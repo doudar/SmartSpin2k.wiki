@@ -8,7 +8,7 @@ The default password is **password**
 
 The configuration page will automatically load on mobile. If you are not setting up on mobile, the configuration page can be found at http://SmartSpin2K.local/
 
-![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/Initial_configuration_mobile_ios.PNG)
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/Initial_configuration_mobile_ios.jpg)
 
 Click on the **Settings** link
 
