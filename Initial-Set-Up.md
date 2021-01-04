@@ -1,6 +1,6 @@
 So you have printed off your parts, followed the build guide, and powered up the SmartSpin2k for the first time. What's left?
 
-On initial boot the SmartSpin2k will create its own Wifi network with the SSID of SmartSpin2k
+On initial boot the SmartSpin2k will create its own Wifi network Access Point with the SSID of “SmartSpin2k”
 
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/wiki_SSID.jpg)
 
@@ -17,5 +17,7 @@ Enter your local WiFi network information with SSID and password.
 
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/SSID_setup.png)
 
-On the next reboot, if the latest update is not installed, and the Wifi Network is connected to the internet, the SmartSpin2k will automatically update. You will notice the blue LED will flash quickly while this process occurs. It should take about 3 minutes. Once the blue LED is flashing slowly it is ready to pair bluetooth sensors.
+On the next reboot, if the latest update is not installed, and the Wifi Network is connected to the internet, the SmartSpin2k will automatically update. You will notice the blue LED will flash quickly while this process occurs. It should take about 3 minutes. Once the blue LED is flashing slowly it is ready to pair bluetooth sensors. Should your local WiFi network not provide internet access, the SmartSpin2k will attempt to connect for 10 seconds, followed by reverting to the default SSID of “SmartSpin2k”.
+
+
 
