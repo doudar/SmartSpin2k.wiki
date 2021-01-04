@@ -16,4 +16,4 @@ Test the shift buttons to make sure the SmartSpin2k can rotate the resistance kn
 
 Now move on to Pairing Bluetooth Sensors! If you prefer to ride without connecting to any smart trainer service, you can now use the SmartSpin2k and control resistance with the shift buttons.
 
-![Watch an Install Video](https://youtu.be/5ZDDF4kHvIE)
+[![Watch an Install Video]](https://youtu.be/5ZDDF4kHvIE)
