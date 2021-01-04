@@ -15,3 +15,5 @@ Have an outlet or extension cord in order to safely route the power cable to the
 Test the shift buttons to make sure the SmartSpin2k can rotate the resistance knob with a few shifts in each direction. If the SmartSpin2k is encountering difficulty rotating the knob, it may be that your resistance knob assembly requires some maintenance. Cleaning and lubricating should solve this. There is also an option in the Settings page which can increase the torque of the SmartSpin2k motor as different spin bikes may require different torque power.
 
 Now move on to Pairing Bluetooth Sensors! If you prefer to ride without connecting to any smart trainer service, you can now use the SmartSpin2k and control resistance with the shift buttons.
+
+![Watch an Install Video](https://youtu.be/5ZDDF4kHvIE)
