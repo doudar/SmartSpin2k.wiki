@@ -1,0 +1,13 @@
+Please confirm that the basic dimensions of your Spin Bike head tube and resistance knob will interface with the SmartSpin2k. If you have any questions about this, leave a note with a photo in the discussions in the [Compatibility thread](https://github.com/doudar/SmartSpin2k/discussions/56). 
+
+Have an outlet or extension cord in order to safely route the power cable to the SmartSpin2k.
+* It is helpful to make sure your resistance knob rotates freely and is in a fairly easy to pedal setting prior to setup.
+* Plug in the power cord to your SmartSpin2k. 
+* Place the SmartSpin2k on the resistance knob of your spin bike, gently press down so that the SmartSpin2k sits flush on the resistance knob. 
+* Wrap the plastic head tube strap around your spin bike head tube, and insert the ends into your SmartSpin2k.
+* Plug the shifter buttons into the SmartSpin2k.
+* Press one of the buttons and observe which direction the SmartSpin2k rotates the resistance knob. Strap the shifters to your handlebar in a location most comfortable for you to press while riding. Most of us run the “increase resistance” shift button on our right side, and “decrease resistance” shift button on the left side.
+
+Test the shift buttons to make sure the SmartSpin2k can rotate the resistance knob with a few shifts in each direction. If the SmartSpin2k is encountering difficulty rotating the knob, it may be that your resistance knob assembly requires some maintenance. Cleaning and lubricating should solve this. There is also an option in the Settings page which can increase the torque of the SmartSpin2k motor as different spin bikes may require different torque power.
+
+Now move on to Pairing Bluetooth Sensors!
