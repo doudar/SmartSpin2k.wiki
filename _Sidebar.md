@@ -2,6 +2,12 @@
 * [[Home|Home]]
 * [Background](Background)
 * [Introduction to the SmartSpin2k](Introduction-to-the-SmartSpin2k)
+* [Summary of Function](Summary-of-Function)
 
 ## Hardware
 * [Recommended Hardware](Recommended-Hardware)
+
+## User Guide
+* [Initial Set Up](Initial-Set-Up)
+* [Installing SmartSpin2k On Your Spin Bike](Installing-SmartSpin2k-On-Your-Spin-Bike)
+* [Pairing Bluetooth Sensors](Pairing-Bluetooth-Sensors)
