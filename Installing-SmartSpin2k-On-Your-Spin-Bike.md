@@ -2,7 +2,8 @@ Please confirm that the basic dimensions of your Spin Bike head tube and resista
 
 Have an outlet or extension cord in order to safely route the power cable to the SmartSpin2k.
 * It is helpful to make sure your resistance knob rotates freely and is in a fairly easy to pedal setting prior to setup.
-* Place the SmartSpin2k on the resistance knob of your spin bike, gently press down so that the SmartSpin2k sits flush on the resistance knob. 
+* Place the SmartSpin2k on the resistance knob of your spin bike, gently press down so that the SmartSpin2k sits flush on the resistance knob.
+ 
 ![Step 1](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/install_step_1.jpg)
 * Wrap the plastic head tube strap around your spin bike head tube, and insert the ends into your SmartSpin2k.
 ![Step 2](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/install_step_2.jpg)
