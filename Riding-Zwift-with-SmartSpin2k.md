@@ -3,3 +3,5 @@ Once you have completed your Bluetooth sensor pairing to the SmartSpin2k, you ar
 Login to Zwift, make sure your device has Bluetooth switched on, and click on “Smart Trainer”.
 
 On this page, click on each sensor type (HR, Power, Cadence, and Smart Trainer), and Select SmartSpin2k as the source. Each item should have a blue background and be indicating the sensor value. If there are any issues, usually a “scan and reconnect” by holding the shifter buttons simultaneously will resolve any problems.
+
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/zwift_connections.jpg)
