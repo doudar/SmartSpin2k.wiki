@@ -1,3 +1,17 @@
 Welcome to the SmartSpin2k wiki!
 
-Please select the links from the right to navigate ------------------->
+## Home
+* [[Home|Home]]
+* [Background](Background)
+* [Introduction to the SmartSpin2k](Introduction-to-the-SmartSpin2k)
+* [Summary of Function](Summary-of-Function)
+
+## Hardware
+* [Recommended Hardware](Recommended-Hardware)
+
+## User Guide
+* [Initial Set Up](Initial-Set-Up)
+* [Installing SmartSpin2k On Your Spin Bike](Installing-SmartSpin2k-On-Your-Spin-Bike)
+* [Pairing Bluetooth Sensors](Pairing-Bluetooth-Sensors)
+* [Riding Zwift with SmartSpin2k](Riding-Zwift-with-SmartSpin2k)
+* [Adjusting SmartSpin2k Settings](Adjusting_SmartSpin2k_Settings)
