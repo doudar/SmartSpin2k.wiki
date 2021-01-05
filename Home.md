@@ -15,3 +15,4 @@ Welcome to the SmartSpin2k wiki!
 * [Pairing Bluetooth Sensors](Pairing-Bluetooth-Sensors)
 * [Riding Zwift with SmartSpin2k](Riding-Zwift-with-SmartSpin2k)
 * [Adjusting SmartSpin2k Settings](Adjusting-SmartSpin2k-Settings)
+* [Riding SmartSpin2k With Heart Rate Derived Power](Riding-SmartSpin2k-With-Heart-Rate-Derived-Power)
