@@ -12,4 +12,4 @@
 * [Installing SmartSpin2k On Your Spin Bike](Installing-SmartSpin2k-On-Your-Spin-Bike)
 * [Pairing Bluetooth Sensors](Pairing-Bluetooth-Sensors)
 * [Riding Zwift with SmartSpin2k](Riding-Zwift-with-SmartSpin2k)
-* [Adjusting SmartSpin2k Settings](Adjusting_SmartSpin2k_Settings)
+* [Adjusting SmartSpin2k Settings](Adjusting-SmartSpin2k-Settings)
