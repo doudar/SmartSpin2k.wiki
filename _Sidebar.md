@@ -14,3 +14,6 @@
 * [Riding Zwift with SmartSpin2k](Riding-Zwift-with-SmartSpin2k)
 * [Adjusting SmartSpin2k Settings](Adjusting-SmartSpin2k-Settings)
 * [Riding SmartSpin2k With Heart Rate Derived Power](Riding-SmartSpin2k-With-Heart-Rate-Derived-Power)
+
+## FAQ
+* [Troubleshooting](Troubleshooting)
