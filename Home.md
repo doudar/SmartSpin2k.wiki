@@ -1,4 +1,4 @@
-Welcome to the SmartSpin2k wiki!
+# 🚴 Welcome to the SmartSpin2k wiki! 🚴
 
 ## Home
 * [[Home|Home]]
