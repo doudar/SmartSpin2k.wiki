@@ -19,4 +19,4 @@
 
 ## FAQ
 * ⚠  [Troubleshooting](Troubleshooting)
-* [Changelog](Changelog)
+* 🕣 [Changelog](Changelog)
