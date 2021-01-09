@@ -17,3 +17,4 @@
 
 ## FAQ
 * [Troubleshooting](Troubleshooting)
+* [Changelog](Changelog)
