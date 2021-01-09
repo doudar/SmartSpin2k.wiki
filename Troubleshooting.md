@@ -10,5 +10,8 @@ Also check if the power meter is connected to the SmartSpin2k. Currently if no B
 * My hearing is very sensitive, the motor is LOUD!
 Try enabling Stealth Chop in the Settings page. The voltage regulator driver will work to quiet the motor.
 
+* I need to upload a new firmware version to the SmartSpin2k ESP32, OTA isn't working!
+Contact @doudar or @fireyeti directlty for the procedure to uploading directly to the ESP32
+
 *My SmartSpink2k is getting warm after prolonged use.
 This issue has yet to be seen, but in a high temperature environment or with high usage, it is possible. Try to lower the Stepper Power in the Settings page
