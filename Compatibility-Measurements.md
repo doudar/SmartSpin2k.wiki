@@ -1,7 +1,7 @@
 In order to determine if the SmartSpin2k is compatible with your spin bike, please note the following measurements. Using calipers will generate the most accurate measurements. Photos with measurements overlayed in the examples below are preferred.
 
 *Distance from back of head tube to center of resistance knob at a height above the resistance knob of ??mm (as the SmartSpin2k sits on top the resistance knob this measurement ensures the device will properly fit)
-![](Hardware/Inserts/Design_Reference_Photos/HMC_side_view_knob_distance.jpg)
+![](https://github.com/doudar/SmartSpin2k/blob/master/Hardware/Inserts/Design_Reference_Photos/HMC_side_view_knob_distance.jpg?raw=true)
 
 *Distance from front of head tube to center of resistance knob at height above the resistance knob of ??mm 
 
