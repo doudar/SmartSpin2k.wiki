@@ -3,10 +3,10 @@ In order to determine if the SmartSpin2k is compatible with your spin bike, plea
 * Distance from back of head tube to center of resistance knob. Make sure measurement is perpindicular to the resistance knob axis of rotation!
 ![](https://github.com/doudar/SmartSpin2k/blob/master/Hardware/Inserts/Design_Reference_Photos/HMC_side_view_knob_distance.jpg?raw=true)
 
-* Largest diameter of resistance knob
+* Smallest diameter of resistance knob
 ![](https://github.com/doudar/SmartSpin2k/blob/master/Hardware/Inserts/Design_Reference_Photos/HMC-top-view-inner-diameter.jpg?raw=true)
 
-* Smallest diameter of resistance knob
+* Largest diameter of resistance knob
 ![](https://github.com/doudar/SmartSpin2k/blob/master/Hardware/Inserts/Design_Reference_Photos/HMC_top_view.jpg?raw=true)
 
 Current design as of 19 Jan 2021 is 54 mm from the front of the device to the center of the knob to the "front" of the device. The distnace from the side 
