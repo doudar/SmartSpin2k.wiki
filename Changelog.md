@@ -5,6 +5,7 @@
 * BLE now connects device on save.
 * BLE Scans are less error prone.
 * MDNS Fix for certain android browsers.
+*and probably lots of other stuff. 
 
 *0.1.1.2 A new binary version is out in OTAUpdates. Units should automatically update to this newest version.
 
