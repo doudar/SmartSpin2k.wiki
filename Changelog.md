@@ -1,3 +1,11 @@
+*0.1.1.11
+All metrics now zero when correct BLE !connected
+Added HR->PWR off/auto switch
+WiFi starts up faster
+BLE now connects device on save
+BLE Scans are less error prone
+MDNS Fix for certain android browsers
+
 *0.1.1.2 A new binary version is out in OTAUpdates. Units should automatically update to this newest version.
 
 Changes:
