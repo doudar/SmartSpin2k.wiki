@@ -1,10 +1,10 @@
 *1.2.6
-*Added limited Telegram BLE debugging information for development. No sensitive information is sent back. I can make this telegram info available as a private group (in Telegram) if anyone is interested in seeing it. This was added because there are a couple BLE devices that don't seem to conform to the standard protocol and we need more information about them to get them to work properly. 
-*Internal web UI links now use IP address instead of the local DNS name for compatibility with certain routers. 
-*Added a favorite icon (favicon.ico) for browser compatibility.
-*Fixed an BLE bug which would occasionally cause a crash on scanning. 
-*Changed priority of subroutines and optimized task memory footprint. 
-*Streamlined the WiFi connect sequence.  
+* Added limited Telegram BLE debugging information for development. No sensitive information is sent back. I can make this telegram info available as a private group (in Telegram) if anyone is interested in seeing it. This was added because there are a couple BLE devices that don't seem to conform to the standard protocol and we need more information about them to get them to work properly. 
+* Internal web UI links now use IP address instead of the local DNS name for compatibility with certain routers. 
+* Added a favorite icon (favicon.ico) for browser compatibility.
+* Fixed an BLE bug which would occasionally cause a crash on scanning. 
+* Changed priority of subroutines and optimized task memory footprint. 
+* Streamlined the WiFi connect sequence.  
 
 *0.1.1.22
 * Power meter will now switch to the most recently connected and disconnect the other.
