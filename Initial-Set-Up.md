@@ -13,7 +13,7 @@ The configuration page will automatically load on mobile. If you are not setting
 Click on the **Settings** link
 
 Enter your local WiFi network information with SSID and password. 
-* The default network information is shown in this photo. If there is no network of the MDNS name entered, the SmartSpin2k will create one with the entered name and password
+* The default network information is shown in this photo. The MDNS name is a name you can use to reach the SmartSpin2K on your network. For instance if you entered DansBike into the MDNS field, you could go to http://DansBike.local to bring up the SmartSpin2K web page. 
 
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/SSID_setup.png)
 
