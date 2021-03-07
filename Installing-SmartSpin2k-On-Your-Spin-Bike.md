@@ -18,5 +18,3 @@ Now move on to Pairing Bluetooth Sensors! If you prefer to ride without connecti
 
 Click on this image to be redirected to a YouTube installation video
 [![Watch an Install Video](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/5323680E-148E-4621-90CA-41B9B51CAFE7.jpeg)](https://youtu.be/5ZDDF4kHvIE)
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/5ZDDF4kHvIE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
