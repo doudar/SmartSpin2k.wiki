@@ -19,4 +19,4 @@
 ## FAQ
 * [Troubleshooting](Troubleshooting)
 * [Changelog](Changelog)
-* [Will the SmartSpin2k Fit My Bike?](Will the SmartSpin2k Fit My Bike?)
+* [Will The SmartSpin2k Fit My Bike?](Will The SmartSpin2k Fit My Bike?)
