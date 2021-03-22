@@ -1,3 +1,16 @@
+*1.3.21
+* SS2K BLE Server now accepts more than one simultaneous connection (you can not connect SS2K to both Zwift and another app simultaneously)
+* Echelon bike is now supported
+* SmartSpin2K.local more accessible with different browsers (fixed certain MDNS dropouts)
+* Flywheel bike support built in (still untested)
+* Backend (client) completely revamped to allow more device decoders, better stability, and faster network speeds.
+* Lots of FTMS server and client polishing
+* Added testing for decoders
+* Versioning now comes from releases
+* NimBLE library included
+* Increased total max connections to 6 devices
+* Refined debugging logs
+
 *1.2.15
 * Fixed BLE cadence when accumulated torque values are present
 * Lowered memory footprint
