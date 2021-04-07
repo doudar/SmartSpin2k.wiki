@@ -24,4 +24,4 @@
 ## FAQ
 * ⚠  [Troubleshooting](Troubleshooting)
 * 🕣 [Changelog](Changelog)
-* 📏 [Fitting the SmartSpin2k](Fitting-the-SmartSpin2k)
+* 📐 [Fitting the SmartSpin2k](Fitting-the-SmartSpin2k)
