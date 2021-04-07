@@ -9,6 +9,9 @@
 ## Hardware
 * 🛒  [Recommended Hardware](Recommended-Hardware)
 
+## Building
+* [Building How To](Building-How-To)
+
 ## User Guide
 * ℹ  [Initial Set Up](Initial-Set-Up)
 * 🔌  [Installing SmartSpin2k On Your Spin Bike](Installing-SmartSpin2k-On-Your-Spin-Bike)
