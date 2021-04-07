@@ -6,6 +6,6 @@ https://www.youtube.com/watch?v=0vqzwOFnhxg
 
  If you are working on a build without the PCB, check out this video from yours truly with a guide on building without the PCB.
 
-![](Pictures/NonPCB Build Guide.png)https://www.youtube.com/watch?v=-ec2tOkglAM
+![](Pictures/NonPCB Build Guide.png) https://www.youtube.com/watch?v=-ec2tOkglAM
 
 The PCB makes the build much simpler, either way you’re going to want a set of DuPont crispers with a set of connectors, plenty of low voltage wiring, flux, solder, a soldering iron, and all of the 3D printed parts. A hot glue gun is helpful for a few strengthening sections.
