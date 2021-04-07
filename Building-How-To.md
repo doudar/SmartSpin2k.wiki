@@ -12,5 +12,5 @@ The PCB makes the build much simpler, either way you’re going to want a set of
 
 Here is a video detailing how to build the wiring harness for the internal shifter cable.
 
-[![Watch the video](Pictures/Shift_Wiring.png)](https://www.youtube.com/watch?v=SHUj3mIhuro)
+[![Watch the video](https://github.com/doudar/SmartSpin2k/blob/51db8bf0e75212a260a602b18d2bfabbc0e16146/Pictures/Shift_Wiring.png)](https://www.youtube.com/watch?v=SHUj3mIhuro)
 
