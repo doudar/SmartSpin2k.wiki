@@ -10,7 +10,7 @@
 * 🛒  [Recommended Hardware](Recommended-Hardware)
 
 ## Building
-* [Building How To](Building-How-To)
+* 👷‍♂️ [Building How To](Building-How-To)
 
 ## User Guide
 * ℹ  [Initial Set Up](Initial-Set-Up)
@@ -24,4 +24,4 @@
 ## FAQ
 * ⚠  [Troubleshooting](Troubleshooting)
 * 🕣 [Changelog](Changelog)
-* [Fitting the SmartSpin2k](Fitting-the-SmartSpin2k)
+* 📏 [Fitting the SmartSpin2k](Fitting-the-SmartSpin2k)
