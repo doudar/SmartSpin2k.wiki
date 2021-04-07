@@ -2,7 +2,7 @@ New Wiki feature with Build guides for the SmartSpin2k circuitry!
 
 Check out the link on the main page to obtain a PCB from PCBway and follow the instructions from Anthony in this video.
 
-[![Watch the video](Pictures/PCB Build.png)](https://www.youtube.com/watch?v=0vqzwOFnhxg)
+[![Watch the video](https://github.com/doudar/SmartSpin2k/blob/develop/Pictures/NonPCB%20Build%20Guide.png)](https://www.youtube.com/watch?v=0vqzwOFnhxg)
 
  If you are working on a build without the PCB, check out this video from yours truly with a guide on building without the PCB.
 
