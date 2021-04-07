@@ -2,10 +2,15 @@ New Wiki feature with Build guides for the SmartSpin2k circuitry!
 
 Check out the link on the main page to obtain a PCB from PCBway and follow the instructions from Anthony in this video.
 
-https://www.youtube.com/watch?v=0vqzwOFnhxg
+[![Watch the video](Pictures/PCB Build.png)](https://www.youtube.com/watch?v=0vqzwOFnhxg)
 
  If you are working on a build without the PCB, check out this video from yours truly with a guide on building without the PCB.
 
-![](Pictures/NonPCB Build Guide.png) https://www.youtube.com/watch?v=-ec2tOkglAM
+[![Watch the video](Pictures/NonPCB Build Guide.png)](https://www.youtube.com/watch?v=-ec2tOkglAM)
 
 The PCB makes the build much simpler, either way you’re going to want a set of DuPont crispers with a set of connectors, plenty of low voltage wiring, flux, solder, a soldering iron, and all of the 3D printed parts. A hot glue gun is helpful for a few strengthening sections.
+
+Here is a video detailing how to build the wiring harness for the internal shifter cable.
+
+[![Watch the video](Pictures/Shift Wiring.png)](https://www.youtube.com/watch?v=SHUj3mIhuro)
+
