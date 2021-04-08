@@ -16,11 +16,11 @@ Here is a video detailing how to build the wiring harness for the internal shift
 
 Follow along on this video to shorten the internal stepper motor cable, and learn how to build your own DuPont style connectors.
 
-[![Watch the video](Pictures/ShifterAssemble.png)](https://www.youtube.com/watch?v=d8sOQqbSALY)
+[![Watch the video](https://github.com/doudar/SmartSpin2k/blob/f90c91c68eecc2985b8614f89dc7cba3c4c78e3a/Pictures/StepperCable.png)](https://www.youtube.com/watch?v=d8sOQqbSALY)
 
 In this video you can see the best technique to build up your external shifter buttons.
 
-[![Watch the video](Pictures/StepperCable.png)](https://www.youtube.com/watch?v=jm69MVKjAxE)
+[![Watch the video](https://github.com/doudar/SmartSpin2k/blob/f90c91c68eecc2985b8614f89dc7cba3c4c78e3a/Pictures/ShifterAssemble.png)](https://www.youtube.com/watch?v=jm69MVKjAxE)
 
 
 
