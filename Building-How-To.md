@@ -1,6 +1,6 @@
 New Wiki feature with Build guides for the SmartSpin2k circuitry!
 
-Check out the link on the main page to obtain a PCB from PCBway and follow the instructions from Anthony in this video.
+Check out the link on the main page readme to obtain a PCB from PCBway and follow the instructions from Anthony in this video.
 
 [![Watch the video](https://github.com/doudar/SmartSpin2k/blob/51db8bf0e75212a260a602b18d2bfabbc0e16146/Pictures/PCB%20Build.png)](https://www.youtube.com/watch?v=0vqzwOFnhxg)
 
@@ -13,4 +13,15 @@ The PCB makes the build much simpler, either way you’re going to want a set of
 Here is a video detailing how to build the wiring harness for the internal shifter cable.
 
 [![Watch the video](https://github.com/doudar/SmartSpin2k/blob/51db8bf0e75212a260a602b18d2bfabbc0e16146/Pictures/Shift_Wiring.png)](https://www.youtube.com/watch?v=SHUj3mIhuro)
+
+Follow along on this video to shorten the internal stepper motor cable, and learn how to build your own DuPont style connectors.
+
+[![Watch the video](Pictures/ShifterAssemble.png)](https://www.youtube.com/watch?v=d8sOQqbSALY)
+
+In this video you can see the best technique to build up your external shifter buttons.
+
+[![Watch the video](Pictures/StepperCable.png)](https://www.youtube.com/watch?v=jm69MVKjAxE)
+
+
+
 
