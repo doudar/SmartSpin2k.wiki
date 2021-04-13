@@ -31,5 +31,7 @@ Stereo RCA-->3.5mm headphone "Y" Cable (Easier and cheaper than making my own "Y
 
 2 #4 X 1/2" flat head screws to attach the ESP32 .
 
+A nice glue gun and a Dupont crimping tool and connector hardware will make the project and wiring go very smoothly.
+
 
 So for $700-$1000 you can build a fully functional smart bike! If you already have a Peloton bike collecting dust in the corner, this will work on that too!
