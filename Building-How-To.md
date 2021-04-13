@@ -1,6 +1,6 @@
 New Wiki feature with Build guides for the SmartSpin2k circuitry!
 
-Check out the link on the main page readme to obtain a PCB from PCBway and follow the instructions from Anthony in this video.
+Check out the link to obtain a [PCB from PCBWay](https://www.pcbway.com/project/shareproject/SmartSpin2k_PCB.html) and follow the instructions from Anthony in this video.
 
 [![Watch the video](https://github.com/doudar/SmartSpin2k/blob/51db8bf0e75212a260a602b18d2bfabbc0e16146/Pictures/PCB%20Build.png)](https://www.youtube.com/watch?v=0vqzwOFnhxg)
 
