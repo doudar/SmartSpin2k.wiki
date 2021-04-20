@@ -25,3 +25,4 @@
 * ⚠  [Troubleshooting](Troubleshooting)
 * 🕣 [Changelog](Changelog)
 * 📐 [Fitting the SmartSpin2k](Fitting-the-SmartSpin2k)
+* [Schwinn IC4 Virtual Power Calibration](Schwinn-IC4-Virtual-Power-Calibration)
