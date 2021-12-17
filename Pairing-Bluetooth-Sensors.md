@@ -1,5 +1,6 @@
 OK, your SmartSpin2k is connected and the blue LED is slowly flashing, ready for you to provide some Bluetooth connections and you’re ready to ride! The SmartSpin2k works best when all sensors are paired directly to it. This allows multiple connections unlike the AppleTV which is limited to two. The SmartSpin2k will act as a Bluetooth multiplexer and serve all of your connections.
 
+# Pairing Bluetooth Sensors
 Navigate any browser which is connected to the same network as the SmartSpin2k to [http://smartspin2k.local/](http://smartspin2k.local/)
 * Click on Bluetooth Scanner
 * ![Bluetooth Settings](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/bluetooth_settings.jpg)
@@ -13,3 +14,12 @@ Navigate any browser which is connected to the same network as the SmartSpin2k t
 * It is also possible, as shown in the hint at the bottom of the page, to scan and reconnect Bluetooth devices by holding the shifter buttons simultaneously for 3 seconds after the SmartSpin2k has powered up. This can be necessary if the Bluetooth sensors weren’t available at system power up.
 
 
+# Pairing spin bikes (Schwinn IC4 / Bowflex C6, Others)
+Navigate any browser which is connected to the same network as the SmartSpin2k to [http://smartspin2k.local/](http://smartspin2k.local/)
+* Click on Bluetooth Scanner
+* ![Bluetooth Settings](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/bluetooth_settings.jpg)
+* Click on the “Scan/Reconnect Devices” button.
+* Your spin bike will not appear in the dropdowns here as a power meter.  
+* Instead, go to the Status Page from the Smartspin Home screen or follow this link [http://smartspin2k.local/status.html](http://smartspin2k.local/status.html)
+* ![Status Screen](https://github.com/doudar/SmartSpin2k/blob/wiki-updates/Pictures/status_screen.png)
+* You will know you have been successful if cadence and watts change as you pedal the bike.
