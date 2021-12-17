@@ -21,5 +21,5 @@ Navigate any browser which is connected to the same network as the SmartSpin2k t
 * Click on the “Scan/Reconnect Devices” button.
 * Your spin bike will not appear in the dropdowns here as a power meter.  
 * Instead, go to the Status Page from the Smartspin Home screen or follow this link [http://smartspin2k.local/status.html](http://smartspin2k.local/status.html)
-* ![Status Screen](https://github.com/doudar/SmartSpin2k/blob/wiki-updates/Pictures/status_screen.png)
+* ![Status Screen](https://github.com/doudar/SmartSpin2k/Pictures/status_screen.png)
 * You will know you have been successful if cadence and watts change as you pedal the bike.
