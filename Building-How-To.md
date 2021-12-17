@@ -8,7 +8,7 @@ Check out the link to obtain a [PCB from PCBWay](https://www.pcbway.com/project/
 
 [![Watch the video](https://github.com/doudar/SmartSpin2k/blob/51db8bf0e75212a260a602b18d2bfabbc0e16146/Pictures/NonPCB%20Build%20Guide.png)](https://www.youtube.com/watch?v=-ec2tOkglAM)
 
-The PCB makes the build much simpler, either way you’re going to want a set of DuPont crispers with a set of connectors, plenty of low voltage wiring, flux, solder, a soldering iron, and all of the 3D printed parts. A hot glue gun is helpful for a few strengthening sections.
+The PCB makes the build much simpler, either way you’re going to want a set of DuPont crimpers with a set of connectors, plenty of low voltage wiring, flux, solder, a soldering iron, and all of the 3D printed parts. A hot glue gun is helpful for a few strengthening sections.
 
 Here is a video detailing how to build the wiring harness for the internal shifter cable.
 
