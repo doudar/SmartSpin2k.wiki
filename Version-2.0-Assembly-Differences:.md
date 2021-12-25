@@ -1,4 +1,4 @@
-You can follow the videos for Version 1 with respect to building the shifters, PCB and cables, then follow the rest of the instructions below for 2.0
+You can follow the [videos for Version 1](Building-How-To) with respect to building the shifters, PCB and cables, then follow the rest of the instructions below for 2.0
 
 ### Assemble the Axle:
 Items required:
