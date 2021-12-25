@@ -8,6 +8,7 @@
 * [Recommended Hardware](Recommended-Hardware)
 
 ## Building
+* [Loading Software](Loading-Software)
 * [Building How To](Building-How-To)
 
 ## User Guide
