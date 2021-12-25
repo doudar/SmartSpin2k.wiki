@@ -1,5 +1,7 @@
 New Wiki feature with Build guides for the SmartSpin2k circuitry!
 
+_This videos in this Wiki are for the version 1.0. But there's good news! Version 2.0 isn't much different (to build). For the 2.0 build changes, follow all of the wiring, PCB and shifter builds below and then go to the [version 2.0 changes page](https://github.com/doudar/SmartSpin2k/wiki/Version-2.0-Assembly-Differences:)_
+ 
 Check out the link to obtain a [PCB from PCBWay](https://www.pcbway.com/project/shareproject/SmartSpin2k_PCB.html) and follow the instructions from Anthony in this video.
 
 [![Watch the video](https://github.com/doudar/SmartSpin2k/blob/51db8bf0e75212a260a602b18d2bfabbc0e16146/Pictures/PCB%20Build.png)](https://www.youtube.com/watch?v=0vqzwOFnhxg)
@@ -21,6 +23,7 @@ Follow along on this video to shorten the internal stepper motor cable, and lear
 In this video you can see the best technique to build up your external shifter buttons.
 
 [![Watch the video](https://github.com/doudar/SmartSpin2k/blob/f90c91c68eecc2985b8614f89dc7cba3c4c78e3a/Pictures/ShifterAssemble.png)](https://www.youtube.com/watch?v=jm69MVKjAxE)
+
 
 
 
