@@ -24,6 +24,12 @@ In this video you can see the best technique to build up your external shifter b
 
 [![Watch the video](https://github.com/doudar/SmartSpin2k/blob/f90c91c68eecc2985b8614f89dc7cba3c4c78e3a/Pictures/ShifterAssemble.png)](https://www.youtube.com/watch?v=jm69MVKjAxE)
 
+#### Esp32 Connection Diagram
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/SmartBike2k_Esp32_Connections.png" alt="esp32 connections" style="height: 300px; width: 100"/> 
+
+#### TMC2225 Connection Diagram
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/SmartSpin2k_TMC_Connections.jpg" alt="esp32 connections" style="height: 200px; width: 100"/> 
+
 
 
 
