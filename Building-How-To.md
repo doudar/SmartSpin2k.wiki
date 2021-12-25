@@ -30,7 +30,7 @@ In this video you can see the best technique to build up your external shifter b
 #### TMC2225 Connection Diagram
 <img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/SmartSpin2k_TMC_Connections.jpg" alt="esp32 connections" style="height: 200px; width: 100"/> 
 
-
+Please keep in mind all of the Esp32 pins above are the GPIO reference and not the actual physical pin locations. (look at the silk screen on the devkit).
 
 
 
