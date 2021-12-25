@@ -22,5 +22,5 @@
 
 ## FAQ
 * [Troubleshooting](Troubleshooting)
-* [Changelog](Changelog)
+* [Changelog](https://github.com/doudar/SmartSpin2k/edit/develop/CHANGELOG.md)
 * [Fitting the SmartSpin2k](Fitting-the-SmartSpin2k)
