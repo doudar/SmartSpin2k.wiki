@@ -5,6 +5,7 @@
 Good News! SmartSpin2k has a method to convert your heart rate into estimated power based on the Brian Mac's spreadsheet. https://www.brianmac.co.uk/pwc170.htm
 
 Access the setup page by clicking on the top link
+
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/heart_rate_to_watts.png)
 
 Note that anytime the SmartSpin2k does not sense power information from another source, it will revert to showing power estimated from the Heart Rate to Watts Setup algorithm.
