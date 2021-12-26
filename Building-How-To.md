@@ -1,4 +1,6 @@
-New Wiki feature with Build guides for the SmartSpin2k circuitry!
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
+
+#### How to build the SS2K
 
 _This videos in this Wiki are for the version 1.0. But there's good news! Version 2.0 isn't much different (to build). For the 2.0 build changes, follow all of the wiring, PCB and shifter builds below and then go to the [version 2.0 changes page](https://github.com/doudar/SmartSpin2k/wiki/Version-2.0-Assembly-Differences:)_
  
