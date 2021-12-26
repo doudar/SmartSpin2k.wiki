@@ -1,4 +1,10 @@
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
+
 Please confirm that the basic dimensions of your Spin Bike head tube and resistance knob will interface with the SmartSpin2k. If you have any questions about this, leave a note with a photo in the discussions in the [Compatibility thread](https://github.com/doudar/SmartSpin2k/discussions/56). 
+
+#### Click the image below to watch an install video for version 1. Version 2 is very similar but the "mounting strap" only goes on one side of the head tube and then you can use zip ties or Velcro to secure it to your head tube. 
+ 
+[![Watch an Install Video](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/5323680E-148E-4621-90CA-41B9B51CAFE7.jpeg)](https://youtu.be/5ZDDF4kHvIE)
 
 Have an outlet or extension cord in order to safely route the power cable to the SmartSpin2k.
 * It is helpful to make sure your resistance knob rotates freely and is in a fairly easy to pedal setting prior to setup.
@@ -17,4 +23,4 @@ Test the shift buttons to make sure the SmartSpin2k can rotate the resistance kn
 Now move on to Pairing Bluetooth Sensors! If you prefer to ride without connecting to any smart trainer service, you can now use the SmartSpin2k and control resistance with the shift buttons.
 
 Click on this image to be redirected to a YouTube installation video
-[![Watch an Install Video](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/5323680E-148E-4621-90CA-41B9B51CAFE7.jpeg)](https://youtu.be/5ZDDF4kHvIE)
+
