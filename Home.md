@@ -1,4 +1,4 @@
-# 🚴 Welcome to the SmartSpin2k wiki! 🚴
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
 
 ## Home
 * 🏡  [[Home|Home]]
