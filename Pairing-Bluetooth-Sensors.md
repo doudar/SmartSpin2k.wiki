@@ -1,3 +1,7 @@
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
+
+#### How do I connect my sensors to the SS2K?
+
 OK, your SmartSpin2k is connected and the blue LED is slowly flashing, ready for you to provide some Bluetooth connections and you’re ready to ride! The SmartSpin2k works best when all sensors are paired directly to it. This allows multiple connections unlike the AppleTV which is limited to two. The SmartSpin2k will act as a Bluetooth multiplexer and serve all of your connections.
 
 # Pairing Bluetooth Sensors
