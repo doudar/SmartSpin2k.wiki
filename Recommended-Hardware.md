@@ -1,3 +1,7 @@
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
+
+#### Recommended Hardware
+
 You'll need the quantity listed below of each item except the driver board. If you'd like to build the PCB version, you can directly order the PCB from https://www.pcbway.com/project/shareproject/SmartSpin2k_PCB.html and omit the LM2596 from the list. (But follow the PCB BOM on the link 
 
 
