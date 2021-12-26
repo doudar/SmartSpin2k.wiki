@@ -1,3 +1,7 @@
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
+
+#### How do I connect SS2K to my network and customize the settings?
+
 So you have printed off your parts, followed the build guide, and powered up the SmartSpin2k for the first time. What's left?
 
 On initial boot the SmartSpin2k will create its own Wifi network Access Point with the SSID of “SmartSpin2k”
