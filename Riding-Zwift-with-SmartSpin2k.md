@@ -1,3 +1,7 @@
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
+
+#### How do I connect SS2K to Zwift?
+
 Once you have completed your Bluetooth sensor pairing to the SmartSpin2k, you are ready to connect to Zwift. As mentioned previously, your best performance will likely result in pairing all sensors to the SmartSpin2k, followed by pairing the SmartSpin2k to your preferred Zwift device.
 
 Login to Zwift, make sure your device has Bluetooth switched on, and click on “Smart Trainer”.
