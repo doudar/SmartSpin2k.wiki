@@ -13,4 +13,4 @@ In order to determine if the SmartSpin2k is compatible with your spin bike, plea
 * Largest diameter of resistance knob
 ![](https://github.com/doudar/SmartSpin2k/blob/master/Hardware/Inserts/Design_Reference_Photos/HMC_top_view.jpg?raw=true)
 
-Current design as of 19 Jan 2021 is 54 mm from the front of the device to the center of the knob to the "front" of the device. The distance from the side of the SmartSpin2k to knob center is 33 mm. Minimum clearance from the back of the headtube to knob center is 60 mm to mount in the designed orientation. SmartSpin2k can be mounted backwards but there is a concern that sweat can run back and down to the connectors.
+The most critical measurement is from the center of your resistance knob to the back of the head tube on your bike. Version 2 requires no less than 49mm. Anything in excess of 49mm and SS2K will fit your bike. 
