@@ -1,3 +1,7 @@
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
+
+#### I don't have a power meter but I still want to use SS2K.
+
 SmartSpin2k has added functionality based on the information from Brian Mac's spreadsheet. https://www.brianmac.co.uk/pwc170.htm
 
 Access the setup page by clicking on the top link
