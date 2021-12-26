@@ -1,3 +1,7 @@
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
+
+#### I want to build version 2 but I don't see any specific guides
+
 You can follow the [videos for Version 1](Building-How-To) with respect to building the shifters, PCB and cables, then follow the rest of the instructions below for 2.0
 
 ### Assemble the Axle:
