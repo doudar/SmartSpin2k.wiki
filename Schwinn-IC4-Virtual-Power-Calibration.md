@@ -1,3 +1,7 @@
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
+
+#### My Schwinn IC4 Power is way off. What can I do?
+
 You can “calibrate” your IC4 without a power meter by (after a warmup) doing a steady state ride at moderate intensity **outside** (on a real bike) on the flat for say 15 minutes to let your HR stabilize and then recording your average speed and HR. 
 
 Then put your average speed and bike information into [http://bikecalculator.com/](http://bikecalculator.com/) to generate watts at that average HR from your outdoor ride.
