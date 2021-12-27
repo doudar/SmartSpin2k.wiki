@@ -14,6 +14,6 @@ The main things needed are:
 
 4. A side profile of the knob so we can see how much "barrel" it has as well as the height of the knob. 
 
-Since there's a lot of variability on knobs and methods of measuring, sometimes it doesn't come out right on the first try. Included will be an insert made exactly to your dimensions as well as another that's 1mm oversize. That way, if the first doesn't fit, the second should work even if you have to shim it with a bit of tape or something else. 
+Since there's a lot of variability on knobs and methods of measuring, sometimes it doesn't come out right on the first try.
 
 Also keep in mind that due to a bunch of factors (mostly because we don't want to break things), the SmartSpin2k isn't a "torque monster". It provides a reasonable amount of torque and should move your knob from stop to stop on a magnetic bike and at least most of the way on friction based resistance bikes. You might have to clean and lubricate your bikes mechanism or loosen a knob tension adjustment to get optimum travel out of it. 
