@@ -2,7 +2,7 @@
 
 #### My bike doesn't have an adapter for it. How do I get one?
 
-We need your bike model and if it's not already in our small database of inserts, you'll have to send some measurements and photos of your bike's resistance knob and work on a custom insert for you. You can take a look at https://github.com/doudar/SmartSpin2k/tree/master/Hardware/Inserts/Design_Reference_Photos for some photographic inspiration :)
+We need your bike model and if it's not already in our small database of inserts, you'll have to send some measurements and photos of your bike's resistance knob and work on a custom insert for you. Look at the [design reference photos](https://github.com/doudar/SmartSpin2k/tree/master/Hardware/Inserts/Design_Reference_Photos) for some photographic inspiration :)
 
 The main things needed are:
 
