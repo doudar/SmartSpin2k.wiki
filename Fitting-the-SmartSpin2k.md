@@ -6,7 +6,7 @@ We need your bike model and if it's not already in our small database of inserts
 
 The main things needed are:
 
-1. The distance from the center of the knob to the back of the head tube (Critical measurement because if it's less than 55mm it may not fit).
+1. The distance from the center of the knob to the back of the head tube (Critical measurement because if it's less than 49mm it may not fit).
 
 2. The largest diameter of the knob (Outside-Outside of the finger grooves) (a straight-on top down photo so I can see how many lobes are on the knob)
 
