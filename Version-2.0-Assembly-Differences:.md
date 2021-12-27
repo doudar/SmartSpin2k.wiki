@@ -46,7 +46,7 @@ Items required:
 
 Items required:
 * Both built up case halves
-* 4x[#8X2" Black Countersinking Screws](https://www.google.com/search?q=%238+2%22+screws+all-purpose+black)
+* 4x[#8X2" Black Oxide Countersinking Screws](https://www.google.com/search?q=%238+2%22+screws+all-purpose+black)
 
 1. Carefully position the wires so they don't pinch between the case halves.
 2. Gently click the case together taking care to not put excess strain on the PCB. 
