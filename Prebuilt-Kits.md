@@ -1,6 +1,6 @@
 # Small quantity of IC4 kits availiable!
 We're really here to help you build your own SmartSpin2K but If you would like a kit with a PCB, send a request to [eMadman](mailto:eMadmanMakes@gmail.com). Cost is $200 USD + shipping for all the printed parts + electronics, for an "almost ready to use IC4 unit".  
 
-The Schwinn IC4 mod is rock solid at this stage and can most likely be adapted to your bike.  If your bike works with Zwift as a standard trainer, there is a possibility this can be mounted to your bike.   If [Inserts](https://github.com/doudar/SmartSpin2k/tree/develop/Hardware/Inserts) are available for your bike, feel free to reach out and I'll see what adaptations are possible for your needs.
+The Schwinn IC4 mod is rock solid at this stage and can most likely be adapted to your bike.  If you have a power meter, or your bike works with Zwift as a standard trainer (like the IC4), this can probably be used with your bike.   If [Inserts](https://github.com/doudar/SmartSpin2k/tree/develop/Hardware/Inserts) are available for your bike, feel free to reach out and I'll see what adaptations are possible for your needs.
 
 Note that if you go this route, this is still an open source hardware project and responsibility lies with **you** as to the proper construction and use. As such, you'll want to at least pull the cover off before use and take a look to ensure it's built to your standards I'll be putting these together on an as ordered basis, so expect up to 2 weeks prior to shipping.
