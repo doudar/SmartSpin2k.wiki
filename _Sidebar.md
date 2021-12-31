@@ -4,8 +4,9 @@
 * [Introduction to the SmartSpin2k](Introduction-to-the-SmartSpin2k)
 * [Summary of Function](Summary-of-Function)
 
-## Hardware
+## Sourcing
 * [Recommended Hardware](Recommended-Hardware)
+* [Pre-Made Kits](Prebuilt-Kits)
 
 ## Building
 * [Loading Software](Loading-Software)
