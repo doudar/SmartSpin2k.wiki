@@ -6,8 +6,9 @@
 * 👋  [Introduction to the SmartSpin2k](Introduction-to-the-SmartSpin2k)
 * 🗜  [Summary of Function](Summary-of-Function)
 
-## Hardware
+## Sourcing
 * 🛒  [Recommended Hardware](Recommended-Hardware)
+* 🚀[Pre-Built Kits](Prebuilt-Kits)
 
 ## Building
 * 😕 [Which Hardware Version?](Version-1-or-Version-2)
