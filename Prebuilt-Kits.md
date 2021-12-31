@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
+
 # Small quantity of IC4 kits availiable!
 We're really here to help you build your own SmartSpin2K but If you would like a kit with a PCB, send a request to [eMadman](mailto:eMadmanMakes@gmail.com). Cost is $200 USD + shipping for all the printed parts + electronics, for an "almost ready to use IC4 unit".  
 
