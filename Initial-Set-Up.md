@@ -57,3 +57,5 @@ You might need to adjust the shifter direction.  These steps will help you test 
 
 * Click Save Settings
 * Test your shifter again and confirm the motor turns in the correct direction.
+
+You are now ready to pair the SmartSpin2K to bluetooth.  [Follow along here for instructions](https://github.com/doudar/SmartSpin2k/wiki/Pairing-Bluetooth-Sensors)
