@@ -47,6 +47,6 @@ You might need to adjust the shifter direction.  These steps will help you test 
 * Navigate to <http://SmartSpin2K.local/> 
 * Click on Settings
 * Scroll down to Shifter Direction and toggle the button
-![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/shifter_direction.png)
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/shifter_direction.png)
 * Click Save Settings
 * Test your shifter again and confirm the motor turns in the correct direction.
