@@ -2,26 +2,51 @@
 
 #### How do I connect SS2K to my network and customize the settings?
 
-So you have printed off your parts, followed the build guide, and powered up the SmartSpin2k for the first time. What's left?
+So you have printed off your parts, followed the build guide, and powered up the SmartSpin2k for the first time. This guide will get you started.
 
-On initial boot the SmartSpin2k will create its own Wifi network Access Point with the SSID of “SmartSpin2k”
+
+# Configure Wifi
+* On initial boot the SmartSpin2k will create its own Wifi network Access Point with the SSID of “SmartSpin2k”
 
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/wiki_SSID.jpg)
 
-The default password is **password**
+* The configuration page will automatically load on mobile. If you are not taken to the page or if you are using a computer, the configuration page can be found at <http://SmartSpin2K.local/>
 
-The configuration page will automatically load on mobile. If you are not setting up on mobile, the configuration page can be found at http://SmartSpin2K.local/
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/wifi_setup.png)
 
-![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/Initial_configuration_mobile_ios.jpg)
+* Enter your local WiFi network information with SSID and password. 
+* Click Submit and wait for the page to refresh.
+* Click Reboot.
+* SmartSpin2K will automatically update if the Wifi Network you paired the device to is connected to the internet.  The blue LED will flash quickly while this process occurs.  This may take up to 3 minutes.  
+* Once the blue LED is flashing slowly, make sure your phone or computer are connected to your home wifi network.
+* Navigate to <http://SmartSpin2K.local/> to confirm that you can access the configuration pages of SmartSpin2K.  You should see a page like this:
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/configuration_page.png)
 
-Click on the **Settings** link
+# Configure Motor Direction
+You may need to flip your motor's orientation depending on how it is wired.  This can be done directly in the SmartSpin2K user interface.  
 
-Enter your local WiFi network information with SSID and password. 
-* The default network information is shown in this photo. The MDNS name is a name you can use to reach the SmartSpin2K on your network. For instance if you entered DansBike into the MDNS field, you could go to http://DansBike.local to bring up the SmartSpin2K web page. 
+* Mount your SmartSpin2K on your bike alternatively, place it on a table with the knob cup facing up towards the ceiling.
+* Navigate to <http://SmartSpin2K.local/> if you are not there already.
+* Click on the Web Shifter link.  **Do not use the wired shifter for this step**
+* Click the "Up" or "Down" button and observe the direction the knob turns.  
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/web_shifter.png)
+* If the knob turned in the direction you expect, great!  You are good to go to the next section.  If not, proceed to the next step:
+* Click back on your browser or navigate to <http://SmartSpin2K.local/>
+* Select Settings
+* Scroll down to Stepper Motor Direction and toggle the button.
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/stepper_direction.png)
+* Click Save Settings
+* Repeat these steps to test shifting on the web shifter again.  The motor should now be turning in the correct direction.
 
-![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/SSID_setup.png)
+# Configure Shifter Direction
+You might need to adjust the shifter direction.  These steps will help you test and change the direction if necessary:
 
-On the next reboot, if the latest update is not installed, and the Wifi Network is connected to the internet, the SmartSpin2k will automatically update. You will notice the blue LED will flash quickly while this process occurs. It should take about 3 minutes. Once the blue LED is flashing slowly it is ready to pair bluetooth sensors. Should your local WiFi network not provide internet access, the SmartSpin2k will attempt to connect for 10 seconds, followed by reverting to the default SSID of “SmartSpin2k”.
-
-
-
+* Connect the shifter to your SmartSpin2K if is not already connected.
+* Press the up or down button on your shifter.  Observe the direction the knob turns
+* If the knob turned in the direction you expect, you're ready to configure bluetooth! If not, proceed to the next step:
+* Navigate to <http://SmartSpin2K.local/> 
+* Click on Settings
+* Scroll down to Shifter Direction and toggle the button
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/shifter_direction.png)
+* Click Save Settings
+* Test your shifter again and confirm the motor turns in the correct direction.
