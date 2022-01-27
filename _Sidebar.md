@@ -25,3 +25,4 @@
 * [Troubleshooting](Troubleshooting)
 * [Changelog](https://github.com/doudar/SmartSpin2k/edit/develop/CHANGELOG.md)
 * [Fitting the SmartSpin2k](Fitting-the-SmartSpin2k)
+* [Viewing logs via UDP](Viewing-logs-via-UDP)
