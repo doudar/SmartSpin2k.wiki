@@ -2,7 +2,9 @@
 
 #### What do all these settings mean?
 
-There are a number of settings available to customize the behavior of your SmartSpin2k to optimize the feel and realism with your Zwift ride. These settings will vary from bike to bike. All settings, aside from Automatic Updates are saved when the Submit button is clicked, and occur immediately. The Automatic Updates will be saved for the following boot
+There are a number of settings available to customize the behavior of your SmartSpin2k to optimize the feel and realism with your Zwift ride. These settings will vary from bike to bike. 
+
+All settings, aside from Automatic Updates are saved when the Submit button is clicked, and occur immediately. The Automatic Updates will be saved for the following boot
 
 ![screenshot of settings](https://github.com/doudar/SmartSpin2k/raw/wiki-updates/Pictures/settings_page.png)
 
@@ -17,7 +19,7 @@ There are a number of settings available to customize the behavior of your Smart
 
 * **Stepper Stealthchop** is just some electrical wizardry. Turn it on! It should optimize the power input/output of the stepper motor.  
 
-* **Automatic Updates** will occur on reboot provided the SmartSpin2k is connected to an active internet connection.
+* **Automatic Updates** will occur on reboot provided the SmartSpin2k is connected to an active internet connection.  
 
 * **Shifter Direction** This setting controls the orientation of the motor and the direction it turns. Depending on how your motor is wired, this may need to be toggled.  Detailed instructions can be found [here](https://github.com/doudar/SmartSpin2k/wiki/Initial-Set-Up#configure-motor-direction)
 
