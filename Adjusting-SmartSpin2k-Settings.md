@@ -25,4 +25,4 @@ All settings, aside from Automatic Updates are saved when the Submit button is c
 
 * **Shifter Direction** This setting controls the direction the shifter turns the knob.  Depending on the orientation your shifters are mounted, you may need to toggle this.  Detailed instructions can be found [here](https://github.com/doudar/SmartSpin2k/wiki/Initial-Set-Up#configure-shifter-direction)
 
-* **Enable UDP Logging** This setting should only be toggled on if you need to access the logs from SS2K on your computer.  Instructions for this can be found [here](https://github.com/doudar/SmartSpin2k/wiki/Viewing-logs-via-UDP)
+* **Enable UDP Logging** Leave this off unless you need access to logs from SS2K on your computer.  Instructions for accessing the UDP logs can be found [here](https://github.com/doudar/SmartSpin2k/wiki/Viewing-logs-via-UDP)
