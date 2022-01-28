@@ -4,7 +4,7 @@
 
 There are a number of settings available to customize the behavior of your SmartSpin2k to optimize the feel and realism with your Zwift ride. These settings will vary from bike to bike. All settings, aside from Automatic Updates are saved when the Submit button is clicked, and occur immediately. The Automatic Updates will be saved for the following boot
 
-![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/adjust_settings_page.jpg)
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/settings_page.jpg)
 
 Shift Step is adjustable from 50 to 1000, and should be adjusted in small increments. As suggested by hovering over the "Shift Step" text, aim for a 30 Watt change.
 
