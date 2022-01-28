@@ -17,7 +17,7 @@ All settings, aside from Automatic Updates are saved when the Submit button is c
 
 * **Stepper Power** is adjustable from 500 to 2000 in milliamps. Let heat be your guide! Ideally select the lowest setting which will turn your resistance knob. Too low of a setting will result in a choppy, under-powered rotation of the knob. Prior to increasing power beyond default, make sure your resistance knob is cleaned and lubricated to the manufacturer specifications from your spin bike.
 
-* **Stepper Stealthchop** is just some electrical wizardry. Turn it on! It should optimize the power input/output of the stepper motor.  
+* **Stepper Stealthchop** is just some electrical wizardry. Turn it on! It should optimize the power input/output of the stepper motor and make it nearly silent.  
 
 * **Automatic Updates** will occur on reboot provided the SmartSpin2k is connected to an active internet connection.  
 
