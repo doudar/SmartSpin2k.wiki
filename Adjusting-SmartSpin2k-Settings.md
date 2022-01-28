@@ -4,14 +4,21 @@
 
 There are a number of settings available to customize the behavior of your SmartSpin2k to optimize the feel and realism with your Zwift ride. These settings will vary from bike to bike. All settings, aside from Automatic Updates are saved when the Submit button is clicked, and occur immediately. The Automatic Updates will be saved for the following boot
 
-![](https://github.com/doudar/SmartSpin2k/raw/wiki-updates/Pictures/settings_page.png)
+![screenshot of settings](https://github.com/doudar/SmartSpin2k/raw/wiki-updates/Pictures/settings_page.png)
 
-Shift Step is adjustable from 50 to 1000, and should be adjusted in small increments. As suggested by hovering over the "Shift Step" text, aim for a 30 Watt change.
+* **Sim Mode Shift Amount**: This setting controls how much each click of the shifter turns the dial.  The ideal setting is different for each bike and person.  Try aiming for a +/- 30 watt change when you click the shifter.  Higher values will turn the knob further.  
 
-Incline Multiplier is adjustable from 1 to 4. Pick the setting which feels most realistic to you
+* **Sim Mode Incline Multiplier** is adjustable from 1 to 10. Pick the setting which feels most realistic to you.  Higher values will make hills feel steeper.  Try starting at 5 and going up and down from there.  
 
-Stepper Power is adjustable from 500 to 2000 in milliamps. Let heat be your guide! Ideally select the lowest setting which will turn your resistance knob. Too low of a setting will result in a choppy, under-powered rotation of the knob. Prior to increasing power beyond default, make sure your resistance knob is cleaned and lubricated to the manufacturer specifications from your spin bike.
+* **ERG Mode Sensitivity** adjusts the aggressiveness of the erg.  This can be adjusted from 1 to 20.  Too low will cause the ERG to be slow at reaching the target wattage.  Too high will cause it to overshoot too far and miss the target in each direction before it settles.  5 is a good starting value.  A little bit of overshoot is okay if it settles on the target output quickly.  This image illustrates the impact of the setting:
+![erg mode settings example](https://github.com/doudar/SmartSpin2k/raw/wiki-updates/Pictures/erg_settings.png)
 
-Stepper Stealthchop is just some electrical wizardry. Turn it on! It should optimize the power input/output of the stepper motor.
+* **Stepper Power** is adjustable from 500 to 2000 in milliamps. Let heat be your guide! Ideally select the lowest setting which will turn your resistance knob. Too low of a setting will result in a choppy, under-powered rotation of the knob. Prior to increasing power beyond default, make sure your resistance knob is cleaned and lubricated to the manufacturer specifications from your spin bike.
 
-Automatic Updates will occur on reboot provided the SmartSpin2k is connected to an active internet connection.
+* **Stepper Stealthchop** is just some electrical wizardry. Turn it on! It should optimize the power input/output of the stepper motor.  
+
+* **Automatic Updates** will occur on reboot provided the SmartSpin2k is connected to an active internet connection.
+
+* **Shifter Direction** This setting controls the orientation of the motor and the direction it turns. Depending on how your motor is wired, this may need to be toggled.  Detailed instructions can be found [here](https://github.com/doudar/SmartSpin2k/wiki/Initial-Set-Up#configure-motor-direction)
+
+* **Shifter Direction** This setting controls the direction the shifter turns the knob.  Depending on the orientation your shifters are mounted, you may need to toggle this.  Detailed instructions can be found [here](https://github.com/doudar/SmartSpin2k/wiki/Initial-Set-Up#configure-shifter-direction)
