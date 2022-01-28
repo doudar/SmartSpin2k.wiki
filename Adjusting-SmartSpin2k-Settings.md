@@ -4,7 +4,7 @@
 
 There are a number of settings available to customize the behavior of your SmartSpin2k to optimize the feel and realism with your Zwift ride. These settings will vary from bike to bike. 
 
-All settings, aside from Automatic Updates are saved when the Submit button is clicked, and occur immediately. The Automatic Updates will be saved for the following boot
+All settings, aside from Automatic Updates are saved when the Submit button is clicked, and occur immediately.  You can adjust these settings mid ride from your browser while you are getting it dialed in.
 
 ![screenshot of settings](https://github.com/doudar/SmartSpin2k/raw/wiki-updates/Pictures/settings_page.png)
 
