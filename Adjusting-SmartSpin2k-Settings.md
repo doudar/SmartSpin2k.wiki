@@ -22,3 +22,5 @@ There are a number of settings available to customize the behavior of your Smart
 * **Shifter Direction** This setting controls the orientation of the motor and the direction it turns. Depending on how your motor is wired, this may need to be toggled.  Detailed instructions can be found [here](https://github.com/doudar/SmartSpin2k/wiki/Initial-Set-Up#configure-motor-direction)
 
 * **Shifter Direction** This setting controls the direction the shifter turns the knob.  Depending on the orientation your shifters are mounted, you may need to toggle this.  Detailed instructions can be found [here](https://github.com/doudar/SmartSpin2k/wiki/Initial-Set-Up#configure-shifter-direction)
+
+* **Enable UDP Logging** This setting should only be toggled on if you need to access the logs from SS2K on your computer.  Instructions for this can be found [here](https://github.com/doudar/SmartSpin2k/wiki/Viewing-logs-via-UDP)
