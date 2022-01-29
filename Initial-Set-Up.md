@@ -6,7 +6,7 @@ So you have printed off your parts, followed the build guide, and powered up the
 
 
 # Configure Wifi
-* On initial boot the SmartSpin2k will create its own Wifi network Access Point with the SSID of “SmartSpin2k”
+* On initial boot the SmartSpin2k will create its own Wifi network Access Point with the SSID of “SmartSpin2k”.  If asked for a password, use "password" without the quotes
 
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/wiki_SSID.jpg)
 
