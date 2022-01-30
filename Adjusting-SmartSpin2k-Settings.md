@@ -10,7 +10,7 @@ All settings, aside from Automatic Updates are saved when the Submit button is c
 
 * **Sim Mode Shift Amount**: This setting controls how much each click of the shifter turns the dial.  The ideal setting is different for each bike and person.  Try aiming for a +/- 30 watt change when you click the shifter.  Higher values will turn the knob further.  
 
-* **Sim Mode Incline Multiplier** is adjustable from 1 to 10. Pick the setting which feels most realistic to you.  Higher values will make hills feel steeper.  Try starting at 5 and going up and down from there.  
+* **Sim Mode Incline Multiplier** is adjustable from 1 to 10. Pick the setting which feels most realistic to you.  Higher values will make hills feel steeper.  Try starting at 5 and going up and down from there.  Please note:  [Zwift defaults to 50% difficulty](https://zwiftinsider.com/using-the-trainer-difficulty-setting-in-zwift/) for hills while other apps may not.  
 
 * **ERG Mode Sensitivity** adjusts the aggressiveness of the erg.  This can be adjusted from 1 to 20.  Too low will cause the ERG to be slow at reaching the target wattage.  Too high will cause it to overshoot too far and miss the target in each direction before it settles.  5 is a good starting value.  A little bit of overshoot is okay if it settles on the target output quickly.  This image illustrates the impact of the setting:
 ![erg mode settings example](https://github.com/doudar/SmartSpin2k/raw/wiki-updates/Pictures/erg_settings.png)
