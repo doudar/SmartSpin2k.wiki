@@ -31,6 +31,7 @@ We have tried to make these instructions accessible and approachable for most le
 6. Click Flash ESP
 
 7. The ESP32 Microcontroller will be flashed with the firmware and the logger will immediately start showing data if flashing was successful:
+
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/flasher_success.png)
 
 ## If you experience an error while flashing
