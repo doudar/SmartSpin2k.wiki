@@ -29,5 +29,5 @@
 * ⚠  [Troubleshooting](Troubleshooting)
 * 🕣 [Changelog](https://github.com/doudar/SmartSpin2k/edit/develop/CHANGELOG.md)
 * 📐 [Fitting the SmartSpin2k](Fitting-the-SmartSpin2k)
-* 🔍 [Schwinn IC4 Virtual Power Calibration](Schwinn-IC4-&-Bowflex-C6-Settings-and-Calibration)
+* 🔍 [Schwinn IC4 & Bowflex C6 Settings and Calibration](Schwinn-IC4-&-Bowflex-C6-Settings-and-Calibration)
 * ⚗️ [Viewing logs via UDP](Viewing-logs-via-UDP)
