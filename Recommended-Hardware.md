@@ -32,7 +32,9 @@ Stereo RCA-->3.5mm headphone "Y" Cable (Easier and cheaper than making my own "Y
 4 #6 X 3/4" (stainless is best) wood screws to attach the top cover.
 
 1 pc 5/16" x 1-1/2" hex head bolt
+
 1pc 5/16" washers
+
 2 pc 5/16" nuts
 
 A nice glue gun and a Dupont crimping tool and connector hardware will make the project and wiring go very smoothly.
