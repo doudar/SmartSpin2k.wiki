@@ -29,11 +29,11 @@ Additional required materials to assemble the SmartSpin2k
 
 Stereo RCA-->3.5mm headphone "Y" Cable (Easier and cheaper than making my own "Y" Cables - cut off the RCA ends and attach the shifter buttons to them). Monoprice is also a good source.  https://www.aliexpress.com/item/4000204275028.html
 
-3mm screws to attach the stepper motor to the crossbar and case.
-
 4 #6 X 3/4" (stainless is best) wood screws to attach the top cover.
 
-2 #4 X 1/2" flat head screws to attach the ESP32 .
+1 pc 5/16" x 1-1/2" hex head bolt
+1pc 5/16" washers
+2 pc 5/16" nuts
 
 A nice glue gun and a Dupont crimping tool and connector hardware will make the project and wiring go very smoothly.
 
