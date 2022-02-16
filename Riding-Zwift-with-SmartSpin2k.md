@@ -12,4 +12,4 @@ On this page, click on each sensor type (HR, Power, Cadence, and Smart Trainer),
 
 Check out a video of the latest SmartSpint2K version following the rolling hills of Zwift.
 
-[![Watch a Video of SS2K following Zwift](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/SS2K_follow_zwift.png)](https://www.youtube.com/watch?v=O8ZMRmwN-dY)
+[![Watch a Video of SS2K following Zwift](https://github.com/doudar/SmartSpin2k/blob/develop/Pictures/SS2K_follow_zwift.png)](https://www.youtube.com/watch?v=O8ZMRmwN-dY)
