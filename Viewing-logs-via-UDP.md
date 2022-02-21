@@ -2,6 +2,8 @@ SmartSpin2K includes a UDP logger to make accessing and storing log data from th
 
 You will need to download and install A UDP logging utility.  For this guide, we will use [Logbert](https://github.com/couchcoding/Logbert).
 
+* Enable UDP Logging from the Settings Screen on SmartSpin2K
+
 * When you start Logbert, you will see the following screen.  Select "Custom UDP Receiver
 
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/logbert_landing.png)
