@@ -1,5 +1,7 @@
 SmartSpin2K includes a UDP logger to make accessing and storing log data from the device easier and more efficient.  Using this requires additional software and instructions.  
 
+**To save radio bandwidth, you can only view HTTP OR UDP logs - not both concurrently.  For example, if you enable UDP logging and view the SmartSpin Debugging Information screen, UDP logging will temporarily be disabled.  When you navigate away, UDP logging will resume.**
+
 You will need to download and install A UDP logging utility.  For this guide, we will use [Logbert](https://github.com/couchcoding/Logbert).
 
 * Enable UDP Logging from the Settings Screen on SmartSpin2K
