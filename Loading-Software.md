@@ -14,7 +14,7 @@ We have tried to make these instructions accessible and approachable for most le
 * Micro USB cable
 * Drivers for flashing the microcontroller.  Instructions to verify if you need drivers and links to install the latest are provided by [Espressif](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers).  You will most likely need the CP210X driver in the link provided.
 * [SmartSpin2K Flasher](https://github.com/SmartSpin2K/SmartSpin2kFlasher/releases/)
-* [The latest SmartSpin2K firmware](https://github.com/doudar/SmartSpin2k/releases/tag/1.12.30) - you need firmware.bin
+* [The latest SmartSpin2K firmware](https://github.com/doudar/SmartSpin2k/releases/) - you need firmware.bin
 
 ## Flashing the SmartSpin2K firmware
 1. Connect a Micro USB cable to your computer and your SmartSpin2K (You do not need the power cable for this)
