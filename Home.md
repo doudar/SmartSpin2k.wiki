@@ -1,5 +1,5 @@
 <img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner" width=100%>
-[![Watch the video](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/Zwift-Sim-Mode.png)](https://youtu.be/O8ZMRmwN-dY)
+[![Watch the video](https://github.com/doudar/SmartSpin2k/blob/develop/Pictures/Zwift-Sim-Mode.png?raw=true)](https://youtu.be/O8ZMRmwN-dY)
 
 ## Home
 * 🏡  [[Home|Home]]
