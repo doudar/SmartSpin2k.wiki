@@ -1,4 +1,4 @@
-## Home
+## What is SmartSpin2k?
 * [[Home|Home]]
 * [Background](Background)
 * [Introduction to the SmartSpin2k](Introduction-to-the-SmartSpin2k)
