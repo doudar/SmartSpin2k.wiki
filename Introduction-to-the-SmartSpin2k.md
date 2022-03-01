@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
 
 
-SmartSpin2k is an open source project that uses an ESP32 and stepper motor to let apps like Zwift automatically control spin bikes that have a resistance knob. The initial target was to use it with Zwift: stationary bike up hills and feel the burn. The SmartSpin2k can also be used to electronically control the resistance knob of a spin bike through the shift buttons with no trainer program.
+SmartSpin2k is an open source project that uses an ESP32 and stepper motor to let fitness apps like Zwift automatically control spin bikes that have a resistance knob. The initial target was to use it with Zwift: stationary bike up hills and feel the burn. The SmartSpin2k can also be used to electronically control the resistance knob of a spin bike through the shift buttons with no trainer program.
 
 #### Summary of Function
 
