@@ -4,8 +4,8 @@
 * 🖼  [Background](Background)
 * 👋  [Introduction to the SmartSpin2k](Introduction-to-the-SmartSpin2k)
 * 🗜  [Summary of Function](Summary-of-Function)
-* 📹 [SmartSpin2K Following Zwift Terrain](https://youtu.be/O8ZMRmwN-dY)
-* 📹 [SmartSpin2K Zwift ERG Mode](https://youtu.be/K6ZDopluKcg)
+* 📹 [Video of SmartSpin2K Following Zwift Terrain](https://youtu.be/O8ZMRmwN-dY)
+* 📹 [Video of SmartSpin2K Zwift ERG Mode](https://youtu.be/K6ZDopluKcg)
 
 ## Sourcing
 * 🛒  [Recommended Hardware](Recommended-Hardware)
