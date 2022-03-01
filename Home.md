@@ -1,5 +1,5 @@
 <img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner" width=100%>
-![](https://github.com/doudar/SmartSpin2k/blob/develop/Pictures/Zwift-Sim-Mode.png?raw=true)
+![](https://github.com/doudar/SmartSpin2k/blob/develop/Pictures/Zwift-Sim-Mode.png)
 
 
 ## What is SmartSpin2k?
