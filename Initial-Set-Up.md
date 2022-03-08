@@ -14,7 +14,7 @@ So you have printed off your parts, followed the build guide, and powered up the
 
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/wifi_setup.png)
 
-* Enter your local WiFi network information with SSID and password. 
+* Enter your local WiFi network information with SSID and password. **Please note:  The SmartSpin2K requires a 2.4ghz wifi connection.  Please ensure you use the correct wifi network if you have separate SSID's for 5ghz and 2.4ghz..**
 * Click Submit and wait for the page to refresh.
 * Click Reboot.
 * SmartSpin2K will automatically update if the Wifi Network you paired the device to is connected to the internet.  The blue LED will flash quickly while this process occurs.  This may take up to 3 minutes.  
