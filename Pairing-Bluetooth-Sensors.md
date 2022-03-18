@@ -12,7 +12,7 @@ Navigate any browser which is connected to the same network as the SmartSpin2k t
 * Have your power pedals charged or with batteries and ready to pair. Also make sure they are not connected to any other devices like the previous step. The SmartSpin2k is confirmed to work with Favero Assioma and Garmin Vector 3 pedals
 * Click on the “Scan/Reconnect Devices” button.
 * Select the HR monitor in the Heart Monitor drop down box.
-* Select the Power Meter in the Power Meter drop down box.
+* Select the Power Meter in the Power Meter drop down box.  **Users with a dedicated power meter and a bike that reports power data must select the appropriate power meter here.  Leaving this setting at Any will cause SmartSpin2K to receive power data from both sources and cause unintended fluctuations in reported data.**
 * Click on the “Save dropdowns for the next reboot” button.
 
 * Now that your sensors are paired and you know it works, It is possible, as shown in the hint at the bottom of the bluetooth scanner page page, to quickly scan and reconnect Bluetooth devices.  Do this by holding both shifter buttons simultaneously for 3 seconds after the SmartSpin2k has powered up. 
