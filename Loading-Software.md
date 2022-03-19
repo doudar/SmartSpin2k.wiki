@@ -6,7 +6,7 @@ This guide will walk you through how to flash your SmartSpin2K and how to apply 
 
 Instructions for compiling through your [IDE are below](#if-you-are-a-developer)
 
-# Flashing as a User
+# Flashing with SmartSpin2K Flasher
 We have tried to make these instructions accessible and approachable for most levels of technical comfort
 
 ## You will need:
