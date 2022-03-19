@@ -36,7 +36,7 @@ We have tried to make these instructions accessible and approachable for most le
 
 ## If you experience an error while flashing
 
-1. There's a pair of holes next to the arm and USB port.  You'll want to access the one on the left of the when you're looking at the back of the device as pictured below.  Stick it in, make sure you can press the button (you'll feel the click).  Leave this in place for the next step.  If you don't have a small enough tool, you will need to disassemble your SmartSpin2K to gain access to the PCB - instructions This is outside the scope of this article.
+1. There's a pair of holes next to the arm and USB port.  You'll want to access the one on the left of the when you're looking at the back of the device as pictured below.  Stick it in, make sure you can press the button (you'll feel the click).  Leave this in place for the next step.  If you don't have a small enough tool, you will need to disassemble your SmartSpin2K to gain access to the PCB.  Disassembly is outside the scope of this article.
 
 <img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/ss2k-boot-button.jpg" width=25% height=25% />
 
