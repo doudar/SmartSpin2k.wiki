@@ -6,7 +6,16 @@ This guide will walk you through how to flash your SmartSpin2K and how to apply 
 
 Instructions for compiling through your [IDE are below](#if-you-are-a-developer)
 
-# Flashing with SmartSpin2K Flasher
+# Updating your existing firmware
+You will need the [The latest SmartSpin2K firmware](https://github.com/doudar/SmartSpin2k/releases/) - firmware.bin
+1. Access http://smartspin2k.local on your browser
+2. Select Update Firmware
+3. For both Username and Password, enter "admin"
+4. Choose firmware.bin (ensure the filename matches this)
+5. Click Update
+6. Once updating is complete, restart your device.
+
+# Flashing with SmartSpin2K Flasher (First time installations or for troubleshooting)
 We have tried to make these instructions accessible and approachable for most levels of technical comfort
 
 ## You will need:
@@ -43,15 +52,6 @@ We have tried to make these instructions accessible and approachable for most le
 2. While pressing the button described above, insert the USB cable into the SmartSpin2K.  You can release the button after a second or two.
 
 3. Repeat steps 2-7 [above](#flashing-the-smartspin2k-firmware)
-
-# Updating your existing firmware
-You will need the [The latest SmartSpin2K firmware](https://github.com/doudar/SmartSpin2k/releases/) - firmware.bin
-1. Access http://smartspin2k.local on your browser
-2. Select Update Firmware
-3. For both Username and Password, enter "admin"
-4. Choose firmware.bin (ensure the filename matches this)
-5. Click Update
-6. Once updating is complete, restart your device.
 
 # If you are a developer and want to use the IDE
 1. Install Microsoft Visual Code. https://code.visualstudio.com/
