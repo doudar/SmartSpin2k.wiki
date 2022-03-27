@@ -44,6 +44,15 @@ We have tried to make these instructions accessible and approachable for most le
 
 3. Repeat steps 2-7 [above](#flashing-the-smartspin2k-firmware)
 
+# Updating your existing firmware
+You will need the [The latest SmartSpin2K firmware](https://github.com/doudar/SmartSpin2k/releases/) - firmware.bin
+1. Access http://smartspin2k.local on your browser
+2. Select Update Firmware
+3. For both Username and Password, enter "admin"
+4. Choose firmware.bin (ensure the filename matches this)
+5. Click Update
+6. Once updating is complete, restart your device.
+
 # If you are a developer and want to use the IDE
 1. Install Microsoft Visual Code. https://code.visualstudio.com/
 2. Install PlatformIO into Visual Code. https://platformio.org/platformio-ide
