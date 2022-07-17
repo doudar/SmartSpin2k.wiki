@@ -59,4 +59,4 @@ This version may be relevant to you if you are a developer or if you'd prefer no
 | qty |           Part          | Amazon                  | Aliexpress 
 |-----|:-----------------------:|-------------------------|-------------------------------------------------------|
 | 1   | LM2596 Buck Converter   | https://amzn.to/33ofggY | https://www.aliexpress.com/item/33014890815.html   |
-| 4 | #6 X 3/4" wood screws | 
+| 4 | #6 X 3/4" wood screws | https://a.co/d/iY7kOIK | |
