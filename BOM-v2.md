@@ -48,7 +48,7 @@ Follow the BOM provided below for the latest parts list.
 |1 | 100uF 25V capacitor | https://octopart.com/25yxj100m5x11-rubycon-24361474 | Source 6mm diameter or smaller | 
 |1 | 0.1uF 50V capacitor | https://octopart.com/c315c104m5u5ta7301-kemet-20253274 | |
 |1 | 1K Ohm resistor | https://octopart.com/rnf14ftd1k00-stackpole+electronics-19224710 | |
-|4 | #10 x 1.75" wood screws | |Not used in direct mount mod |
+|4 | #8 x 1.75" wood screws | |Not used in direct mount mod |
 
 
 ## Hand Wired Version
