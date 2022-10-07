@@ -2,7 +2,6 @@
 * [[Home|Home]]
 * [Background](Background)
 * [Introduction to the SmartSpin2k](Introduction-to-the-SmartSpin2k)
-* [Summary of Function](Summary-of-Function)
 
 ## Sourcing
 * [Recommended Hardware](Recommended-Hardware)
