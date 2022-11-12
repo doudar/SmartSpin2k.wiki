@@ -3,7 +3,6 @@
 ## What is SmartSpin2k?
 * 🖼  [Background](Background)
 * 👋  [Introduction to the SmartSpin2k](Introduction-to-the-SmartSpin2k)
-* 🗜  [Summary of Function](Summary-of-Function)
 * 📹 [Video of SmartSpin2K Following Zwift Terrain](https://youtu.be/O8ZMRmwN-dY)
 * 📹 [Video of SmartSpin2K Zwift ERG Mode](https://youtu.be/K6ZDopluKcg)
 
