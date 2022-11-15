@@ -15,7 +15,8 @@ You will need the [The latest SmartSpin2K firmware](https://github.com/doudar/Sm
 5. For both Username and Password, enter "admin"
 6. Choose firmware.bin (ensure the filename exactly matches this)
 7. Click Update
-8. Once updating is complete, restart your device.
+8. Once updating is complete (the progress bar shows 100%), the SS2k will automatically reboot.
+9. You can then check the installed firmware version at the bottom of http://smartspin2k.local/index.html
 
 # Flashing with SmartSpin2K Flasher (First time installations or for troubleshooting)
 We have tried to make these instructions accessible and approachable for most levels of technical comfort
