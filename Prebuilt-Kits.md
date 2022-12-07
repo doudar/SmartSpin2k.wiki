@@ -3,7 +3,7 @@
 # Small quantity of IC4 kits availiable!
 We're really here to help you build your own SmartSpin2K but If you would like a kit with a PCB, we have a couple of options available. 
 
-If you have a Schwinn IC4, Bowflex C6 or an Echelon Connect Sport, you can go directly to the [eMadman's Etsy Shop](https://www.etsy.com/shop/eMadmanMakes?ref=simple-shop-header-name&listing_id=1198865613).
+If you have a Schwinn IC4, Bowflex C6, Echelon Connect Sport,or Peloton you can go directly to the [eMadman's Etsy Shop](https://www.etsy.com/shop/eMadmanMakes?ref=simple-shop-header-name&listing_id=1198865613).
 
 Otherwise if you have a different bike, need customization or would rather not pay the Etsy fees, send an email request to [eMadman](mailto:eMadmanMakes@gmail.com). Cost is $200 USD + shipping for all the printed parts + electronics, for an "almost ready to use [SS2K IC4 unit](https://github.com/doudar/SmartSpin2k/tree/develop/Hardware/MODS/Case%20V2%20-%20Schwinn%20IC4%20Mod)". 
 
