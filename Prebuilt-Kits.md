@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
 
-# Small quantity of IC4 kits availiable!
+# Small quantity of prebuilt and DIY kits availiable!
 We're really here to help you build your own SmartSpin2K but If you would like a SmartSpin2K, we have a couple of options available.
 
 ## DIY
