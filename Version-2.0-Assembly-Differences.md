@@ -21,7 +21,7 @@ Items required:
 5. Screw the Knob cup onto the bolt until it tightens against the bearings. Hold the gear with a towel to tighten it by hand being careful not to strip out the indentation for the hex nut on the knob cup. Don't worry about getting it too tight as the Loctite will keep it in place. 
 6. Install the washer over the bolt and apply more Loctite on the end of the bolt and tighten with a 1/2" socket, holding the knob cup with your other hand. 
    
-![Axle Assembly](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Hardware/Case%20Version2/Axel_Assembly.gif)
+![Axle Assembly](https://github.com/doudar/SmartSpin2k/blob/develop/Hardware/V2%20-%20Through%20Hole/Universal%20Mount/Axel_Assembly.gif)
 
 ### 
 
@@ -40,7 +40,7 @@ Items required:
 2. Pre-wire the DC power connector and 3.5mm jack with JST connectors and place them in the respective holes in each case half. 
 3. Place the stepper motor, axle, and PCB into their respective locations in the case half. 
 
-![Assembly](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Hardware/Case%20Version2/Assembly.gif)
+![Assembly](https://github.com/doudar/SmartSpin2k/blob/develop/Hardware/V2%20-%20Through%20Hole/Universal%20Mount/Assembly.gif)
 
 ### Assemble the case halves. 
 
@@ -52,4 +52,4 @@ Items required:
 2. Gently click the case together taking care to not put excess strain on the PCB. 
 3. Tighten the 4 screws into the case. 
 
-![Assembly](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Hardware/Case%20Version2/Case_Assembly.gif)
+![Assembly](https://github.com/doudar/SmartSpin2k/blob/develop/Hardware/V2%20-%20Through%20Hole/Universal%20Mount/Case_Assembly.gif)
