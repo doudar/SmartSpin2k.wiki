@@ -15,7 +15,7 @@ Version 2 features:
 - Less printed parts.
 - Less hardware. 
 
-[Find Version 2 Here](https://github.com/doudar/SmartSpin2k/tree/develop/Hardware/Case%20Version2)
+[Find Version 2 Here](https://github.com/doudar/SmartSpin2k/tree/develop/Hardware/V2%20-%20Through%20Hole)
 
 <img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/Version2.0.jpg" alt="Hardware 2.0" style="height: 300px; width: 100"/> 
 
