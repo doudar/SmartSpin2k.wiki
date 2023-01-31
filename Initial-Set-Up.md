@@ -8,11 +8,11 @@ So you have printed off your parts, followed the build guide, and powered up the
 # Configure Wifi
 * On initial boot the SmartSpin2k will create its own Wifi network Access Point with the SSID of “SmartSpin2k”.  If asked for a password, use "password" without the quotes
 
-![](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/wiki_SSID.jpg)
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/wiki_SSID.jpg)
 
 * The configuration page will automatically load on mobile. If you are not taken to the page or if you are using a computer, the configuration page can be found at <http://SmartSpin2K.local/>
 
-![](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/wifi_setup.png)
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/wifi_setup.png)
 
 * Enter your local WiFi network information with SSID and password. Please note:  The SmartSpin2K requires a 2.4ghz wifi connection.  Please ensure you use the correct wifi network if you have separate SSID's for 5ghz and 2.4ghz..
 * Click Submit and wait for the page to refresh.
@@ -21,7 +21,7 @@ So you have printed off your parts, followed the build guide, and powered up the
 * Once the blue LED is flashing slowly, make sure your phone or computer are connected to your home wifi network.
 * Navigate to <http://SmartSpin2K.local/> to confirm that you can access the configuration pages of SmartSpin2K.  You should see a page like this:
 
-![](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/configuration_page.png)
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/configuration_page.png)
 
 # Configure Motor Direction
 You may need to flip your motor's orientation depending on how it is wired.  This can be done directly in the SmartSpin2K user interface.  
@@ -31,14 +31,14 @@ You may need to flip your motor's orientation depending on how it is wired.  Thi
 * Click on the Web Shifter link.  **Do not use the wired shifter for this step**
 * Click the "Up" or "Down" button and observe the direction the knob turns.  
 
-![](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/web_shifter.png)
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/web_shifter.png)
 
 * If the knob turned in the direction you expect, great!  You are good to go to the next section.  If not, proceed to the next step:
 * Click back on your browser or navigate to <http://SmartSpin2K.local/>
 * Select Settings
 * Scroll down to Stepper Motor Direction and toggle the button.
 
-![](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/stepper_direction.png)
+![](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/stepper_direction.png)
 
 * Click Save Settings
 * Repeat these steps to test shifting on the web shifter again.  The motor should now be turning in the correct direction.
@@ -53,7 +53,7 @@ You might need to adjust the shifter direction.  These steps will help you test 
 * Click on Settings
 * Scroll down to Shifter Direction and toggle the button
 
-![shifter direction](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/shifter_direction.png)
+![shifter direction](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/shifter_direction.png)
 
 * Click Save Settings
 * Test your shifter again and confirm the motor turns in the correct direction.
