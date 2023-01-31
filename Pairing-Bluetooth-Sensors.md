@@ -7,7 +7,7 @@ OK, your SmartSpin2k is connected and the blue LED is slowly flashing, ready for
 # Pairing Bluetooth Sensors
 Navigate any browser which is connected to the same network as the SmartSpin2k to [http://smartspin2k.local/](http://smartspin2k.local/)
 * Click on Bluetooth Scanner
-* ![Bluetooth Settings](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/bluetooth_settings.png)
+* ![Bluetooth Settings](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/bluetooth_settings.png)
 * Make sure you are wearing your HR sensor and it is not paired via Bluetooth to any other devices like a Garmin watch or iPad/iPhone
 * Have your power pedals charged or with batteries and ready to pair. Also make sure they are not connected to any other devices like the previous step. The SmartSpin2k is confirmed to work with Favero Assioma and Garmin Vector 3 pedals
 * Click on the “Scan/Reconnect Devices” button.
@@ -22,7 +22,7 @@ This can be necessary if the Bluetooth sensors weren’t available or turned on 
 # Pairing spin bikes (Schwinn IC4 / Bowflex C6, Others)
 Navigate any browser which is connected to the same network as the SmartSpin2k to [http://smartspin2k.local/](http://smartspin2k.local/)
 * Click on Bluetooth Scanner
-* ![Bluetooth Settings](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/bluetooth_settings.png)
+* ![Bluetooth Settings](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/bluetooth_settings.png)
 * Click on the “Scan/Reconnect Devices” button.
 * Your spin bike will not appear in the dropdowns here as a power meter.  
 * Instead, go to the Status Page from the Smartspin Home screen or follow this link [http://smartspin2k.local/status.html](http://smartspin2k.local/status.html)
