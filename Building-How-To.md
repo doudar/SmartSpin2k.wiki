@@ -2,7 +2,9 @@
 
 #### How to build the SS2K
 
-_This videos in this Wiki are for the version 1.0. But there's good news! Version 2.0 isn't much different (to build). For the 2.0 build changes, follow all of the wiring, PCB and shifter builds below and then go to the [version 2.0 changes page](https://github.com/doudar/SmartSpin2k/wiki/Version-2.0-Assembly-Differences:)_
+ -For Building Rev 3 (the newest) check out [BUILDING REV3.](https://github.com/doudar/SmartSpin2k/blob/develop/SS2kR3BuildingInstructions.pdf)
+
+-The videos in this Wiki are for the version 1.0. But there's good news! Version 2.0 isn't much different (to build). For the 2.0 build changes, follow all of the wiring, PCB and shifter builds below and then go to the [version 2.0 changes page](https://github.com/doudar/SmartSpin2k/wiki/Version-2.0-Assembly-Differences:)_
  
 Check out the link to obtain a [PCB from PCBWay](https://www.pcbway.com/project/shareproject/SmartSpin2k_PCB.html) and follow the instructions from Anthony in this video.
 
