@@ -3,6 +3,10 @@
 # Peloton operating modes
 There are two modes of operation with Peloton, controlled by a switch on the side of the SmartSpin2K.  The mode of operation you choose depends entirely on your use case.  Setup and start procedures differ slightly for each mode.
 
+Use Tablet mode if you are uncomfortable sideloading apps onto the Peloton tablet or if you want the simplest integration without any additional effort for users.  You may prefer this if you go back and forth between Peloton and other apps regularly.
+
+Use TX mode if you want to unlock the full potential of the display and tablet on your bike.
+
 ## Tablet Mode
 Tablet mode is the most for most users to work with.  This requires no modifications to the tablet and works nicely within the Peloton ecosystem. 
 
@@ -22,6 +26,8 @@ To enable Tablet mode, flip the switch on the side of your device to face toward
 Disconnect the male end of the 3.5mm y-splitter from the tablet.  Connect the male 3.5mm connectors from the breakout cable and from the bike's sensor to the other two ends of the y splitter.
 
 [Connect to Zwift or other apps](https://github.com/doudar/SmartSpin2k/wiki/Riding-Zwift-with-SmartSpin2k)
+
+Note:  You must reconnect the y-splitter to the peloton tablet if using the Peloton service for your rides.
 
 # Peloton Wiring
 [insert photo here]
