@@ -1,5 +1,10 @@
 <img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
 
+# Using this guide
+Owners of V1 and V2 hardware require a power meter.  Additionally, the higher end Peloton Bike+ requires a dedicated power meter as well - regardless of hardware version.  Please see the [Bluetooth Pairing guide](https://github.com/doudar/SmartSpin2k/wiki/Pairing-Bluetooth-Sensors) for pairing instructions.
+
+V3 hardware works natively with Peloton Bike.  The instructions below describe the usage scenarios with Peloton Bike hardware.
+
 # Peloton operating modes
 There are two modes of operation with Peloton, controlled by a switch on the side of the SmartSpin2K.  The mode of operation you choose depends entirely on your use case.  Setup and start procedures differ slightly for each mode.
 
