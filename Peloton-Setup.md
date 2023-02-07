@@ -35,4 +35,4 @@ Note:  You must reconnect the y-splitter to the peloton tablet if using the Pelo
 # Peloton Automatic Resistance
 Through the use of Qdomyos-Zwift, it will soon be possible to have automatic resistance for your instructor-guided rides in Peloton.  For this to work, you will need to use Tablet Mode and a secondary Android/IOS device running Qdomyos-Zwift.  In the near future, it may be possible to run QZ directly off the Peloton tablet.
 
-[Learn more here](https://robertoviola.cloud/qdomyos-zwift-guide/)
+[Learn more here](https://www.qzfitness.com/)
