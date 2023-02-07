@@ -20,7 +20,7 @@
 * ℹ  [Initial Set Up](Initial-Set-Up)
 * 🔌  [Installing SmartSpin2k On Your Spin Bike](Installing-SmartSpin2k-On-Your-Spin-Bike)
 * 📶  [Pairing Bluetooth Sensors](Pairing-Bluetooth-Sensors)
-* 📶  [Peloton Setup](Peloton-Setup]
+* 📶  [Peloton Setup](Peloton-Setup)
 * 🚵  [Riding Zwift with SmartSpin2k](Riding-Zwift-with-SmartSpin2k)
 * 🔧  [Adjusting SmartSpin2k Settings](Adjusting-SmartSpin2k-Settings)
 * 💓  [Riding SmartSpin2k With Heart Rate Derived Power](Riding-SmartSpin2k-With-Heart-Rate-Derived-Power)
