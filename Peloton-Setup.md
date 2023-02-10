@@ -8,9 +8,9 @@ V3 hardware works natively with Peloton Bike.  The instructions below describe t
 # Peloton operating modes
 There are two modes of operation with Peloton, controlled by a switch on the side of the SmartSpin2K.  The mode of operation you choose depends entirely on your use case.  Setup and start procedures differ slightly for each mode.
 
-Use Tablet mode if you are uncomfortable sideloading apps onto the Peloton tablet or if you want the simplest integration without any additional effort for users.  You may prefer this if you go back and forth between Peloton and other apps regularly.
+Use Tablet mode if you you want the simplest integration without any additional effort for non-SmartSpin2K users.  You may prefer this if you go back and forth between Peloton and other apps regularly.  
 
-Use TX mode if you want to unlock the full potential of the display and tablet on your bike.
+Use TX mode if you want to fully unlock the potential of what SmartSpin2k and the Peloton tablet can offer.  This requires sideloading your own apps (this may void your warranty) onto the bike or simply not using the bike's tablet at all. Note that sideloading apps is not supported by the SmartSpin2K development team.  
 
 ## Tablet Mode
 Tablet mode is the most for most users to work with.  This requires no modifications to the tablet and works nicely within the Peloton ecosystem. 
