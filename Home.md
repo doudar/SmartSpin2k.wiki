@@ -15,6 +15,7 @@
 * 💻 [Loading Software](Loading-Software)
 * 👷‍♂️ [Building How To](Building-How-To)
 * 🔩 [Version 2.0 Assembly](https://github.com/doudar/SmartSpin2k/wiki/Version-2.0-Assembly-Differences)
+* 🔩 [Version 3.0 Assembly](https://github.com/doudar/SmartSpin2k/wiki/Building-R3)
 
 ## User Guide
 * ℹ  [Initial Set Up](Initial-Set-Up)
