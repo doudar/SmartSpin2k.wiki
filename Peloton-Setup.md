@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/ss2k_wiki_banner.png" alt="ss2k banner">
 
 # Using this guide
-Owners of V1 and V2 hardware require a power meter.  Additionally, the higher end Peloton Bike+ requires a dedicated power meter as well - regardless of hardware version.  Please see the [Bluetooth Pairing guide](https://github.com/doudar/SmartSpin2k/wiki/Pairing-Bluetooth-Sensors) for pairing instructions.
+Owners of SmartSpin2k V1 and V2 require a power meter.  Additionally, the higher end Peloton Bike+ requires a dedicated power meter as well.  Please see the [Bluetooth Pairing guide](https://github.com/doudar/SmartSpin2k/wiki/Pairing-Bluetooth-Sensors) for pairing instructions.
 
 V3 hardware works natively with Peloton Bike.  The instructions below describe the usage scenarios with Peloton Bike hardware.
 
@@ -25,6 +25,8 @@ Start a free ride in Peloton.
 
 ## TX Mode
 TX mode can be thought of as a headless mode - it does not require a free ride to be enabled in the Peloton tablet.  This enables many possibilities for users:  You can run your own apps directly on the tablet (this may void your warranty), or you can simply leave the tablet off.  This mode is also useful if your tablet is damaged or inoperable since SS2K can present your ride data to any app of your choice.
+
+**Note**:  It has been reported that not all bikes work in this mode.  At the time of this writing, the issue may be on the bike's tablet itself.  A loopback cable can be used to try and force operation.  One of these can be created by using a 2x male to 1x female 3.5mm stereo headphone splitter and connecting one of the male ends into the female end.  By looping one of the male ends of this cable into the female end and connecting the remaining male end to the bike's tablet, you can trick the bike into thinking the sensor cable is connected.
 
 To enable Tablet mode, flip the switch on the side of your device to face towards the ground.
 
