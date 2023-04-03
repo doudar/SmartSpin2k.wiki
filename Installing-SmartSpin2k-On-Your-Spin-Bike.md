@@ -2,6 +2,25 @@
 
 Please confirm that the basic dimensions of your Spin Bike head tube and resistance knob will interface with the SmartSpin2k. If you have any questions about this, leave a note with a photo in the discussions in the [Compatibility thread](https://github.com/doudar/SmartSpin2k/discussions/56). 
 
+# Version 3
+1. Use some Zip ties to mount the breakout cable to your bike.  You will want this to be in reach of the power cable and shifter cable.  
+![Breakout cable](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/r3_breakout_cable.png)
+1. If using a wired shifter, mount it onto your bike and connect the headphone connector for the shifter to the breakout cable.
+1. Peloton users only: connect one of the female ends of as 2x Female to 1x Male 3.5mm Headphone Y splitter to the breakout cable.  Connect the other female end of the Y cable to the bike's sensor cable.  Finally, if using [Tablet Mode](https://github.com/doudar/SmartSpin2k/wiki/Peloton-Setup#tablet-mode), connect the Male connector the the rear of your Peloton Bike's tablet
+![Wiring diagram for Peloton Y Splitter](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/peloton_wiring_diagram.png)
+![Photo of Peloton Bike wiring](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/peloton_wiring_photo.png)
+1. Connect the power cable to the DC Power connector on the breakout cable
+1. Use a 30mm Bolt and hex nut to install the arm to the SmartSpin2K body
+1. Install another 30mm bolt and hex nut onto the bike mount.  Attach the bike mount to the front tube of your bike using a cable tie
+![bike mount](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/bike_mount.png)
+1. Place SmartSpin2K onto your bike and snap arm onto bike mount
+![Mount SS2K on Bike](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/SS2K_mounting.jpg)
+1. Connect cable from SmartSpin2K to Breakout cable on bike.  There are arrows on the cable indicating the correct orientation for the connection. 
+![DIN Connector](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/DIN_connector.jpg)
+
+
+# Version 1 & 2
+
 #### Click the image below to watch an install video for version 1. Version 2 is very similar but the "mounting strap" only goes on one side of the head tube and then you can use zip ties or Velcro to secure it to your head tube. 
  
 [![Watch an Install Video](https://raw.githubusercontent.com/doudar/SmartSpin2k/master/Pictures/5323680E-148E-4621-90CA-41B9B51CAFE7.jpeg)](https://youtu.be/5ZDDF4kHvIE)
