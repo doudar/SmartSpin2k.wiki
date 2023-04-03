@@ -7,7 +7,7 @@ Please confirm that the basic dimensions of your Spin Bike head tube and resista
 ![Breakout cable](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/r3_breakout_cable.png)
 1. If using a wired shifter, mount it onto your bike and connect the headphone connector for the shifter to the breakout cable.
 1. Peloton users only: connect one of the female ends of as 2x Female to 1x Male 3.5mm Headphone Y splitter to the breakout cable.  Connect the other female end of the Y cable to the bike's sensor cable.  Finally, if using [Tablet Mode](https://github.com/doudar/SmartSpin2k/wiki/Peloton-Setup#tablet-mode), connect the Male connector the the rear of your Peloton Bike's tablet
-![Wiring diagram for Peloton Y Splitter](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/peloton_wiring_diagram.png)
+![Wiring diagram for Peloton Y Splitter](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/Peloton_wiring_diagram.png)
 ![Photo of Peloton Bike wiring](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/peloton_wiring_photo.png)
 1. Connect the power cable to the DC Power connector on the breakout cable
 1. Use a 30mm Bolt and hex nut to install the arm to the SmartSpin2K body
