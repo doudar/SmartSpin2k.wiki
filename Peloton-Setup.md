@@ -34,9 +34,6 @@ Disconnect the male end of the 3.5mm y-splitter from the tablet.  Connect the ma
 
 Note:  You must reconnect the y-splitter to the peloton tablet if using the Peloton service for your rides.
 
-# Peloton Wiring
-[insert photo here]
-
 # Peloton Automatic Resistance
 Through the use of Qdomyos-Zwift, it will soon be possible to have automatic resistance for your instructor-guided rides in Peloton.  For this to work, you will need to use Tablet Mode and a secondary Android/IOS device running Qdomyos-Zwift.  In the near future, it may be possible to run QZ directly off the Peloton tablet.
 
