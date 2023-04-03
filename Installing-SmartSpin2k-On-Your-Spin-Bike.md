@@ -15,7 +15,7 @@ Please confirm that the basic dimensions of your Spin Bike head tube and resista
 ![bike mount](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/bike_mount.png)
 1. Place SmartSpin2K onto your bike and snap arm onto bike mount
 ![Mount SS2K on Bike](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/SS2K_mounting.jpg)
-1. Connect cable from SmartSpin2K to Breakout cable on bike.  There are arrows on the cable indicating the correct orientation for the connection. 
+1. Connect cable from SmartSpin2K to Breakout cable on bike.  There are arrows on the cable indicating the correct orientation for the connection. You can connect and disconnect SmartSpin2K from this connector between rides.
 ![DIN Connector](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/DIN_connector.jpg)
 
 
