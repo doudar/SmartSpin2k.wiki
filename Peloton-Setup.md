@@ -28,7 +28,7 @@ TX mode can be thought of as a headless mode - it does not require a free ride t
 
 **Note**:  It has been reported that not all bikes work in this mode.  At the time of this writing, the issue may be on the bike's tablet itself.  A loopback cable can be used to try and force operation.  One of these can be created by using a 2x male to 1x female 3.5mm stereo headphone splitter and connecting one of the male ends into the female end.  By looping one of the male ends of this cable into the female end and connecting the remaining male end to the bike's tablet, you can trick the bike into thinking the sensor cable is connected.
 
-To enable Tablet mode, flip the switch on the side of your device to face towards the ground.
+To enable TX mode, flip the switch on the side of your device to face towards the ground.
 
 Disconnect the male end of the 3.5mm y-splitter from the tablet.  Connect the male 3.5mm connectors from the breakout cable and from the bike's sensor to the other two ends of the y splitter.
 
