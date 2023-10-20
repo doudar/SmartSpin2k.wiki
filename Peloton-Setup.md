@@ -8,8 +8,8 @@ V3 hardware works natively with Peloton Bike.  The instructions below describe t
 # Peloton operating modes
 There are two modes of operation with Peloton, controlled by a switch on the side of the SmartSpin2K. The mode of operation you choose depends entirely on your use case. Setup and start procedures differ slightly for each mode.
 
-Tablet mode - Peloton tablet controls communications with the bike. 
-TX mode - SmartSpin2k controls communications with the bike. 
+-**Tablet mode** - Peloton tablet controls communications with the bike. 
+-**TX mode** - SmartSpin2k controls communications with the bike. 
 
 ## Tablet Mode
 
