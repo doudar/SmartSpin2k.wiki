@@ -22,7 +22,7 @@ Ensure the male end of the 3.5mm y-splitter is connected to your tablet. Connect
 Start a free ride in Peloton.
 
 [Connect to Zwift or other apps](https://github.com/doudar/SmartSpin2k/wiki/Riding-Zwift-with-SmartSpin2k)
-![tablet mode](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/Tablet_Control.png)
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/Tablet_Control.png" width="200">
 ## TX Mode
 TX mode can be thought of as a headless mode - it does not require a free ride to be enabled in the Peloton tablet. This enables many possibilities for users:  You can run your own apps directly on the tablet (such as moonlight - this may void your warranty), or you can simply turn the tablet off.  This mode is also useful if your tablet is damaged since SmartSpin2k can present your ride data to any app of your choice.
 
