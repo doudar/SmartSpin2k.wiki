@@ -22,7 +22,7 @@ Ensure the male end of the 3.5mm y-splitter is connected to your tablet. Connect
 Start a free ride in Peloton.
 
 [Connect to Zwift or other apps](https://github.com/doudar/SmartSpin2k/wiki/Riding-Zwift-with-SmartSpin2k)
-![tablet mode](https://raw.githubusercontent.com/doudar/SmartSpin2k/blob/wiki-updates/Pictures/Tablet_Control.png)
+![tablet mode](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/Tablet_Control.png)
 ## TX Mode
 TX mode can be thought of as a headless mode - it does not require a free ride to be enabled in the Peloton tablet. This enables many possibilities for users:  You can run your own apps directly on the tablet (such as moonlight - this may void your warranty), or you can simply turn the tablet off.  This mode is also useful if your tablet is damaged since SmartSpin2k can present your ride data to any app of your choice.
 
@@ -35,7 +35,7 @@ Disconnect the male end of the 3.5mm y-splitter from the tablet and leave the 3.
 [Connect to Zwift or other apps](https://github.com/doudar/SmartSpin2k/wiki/Riding-Zwift-with-SmartSpin2k)
 
 Note:  You must reconnect the y-splitter to the peloton tablet if using the Peloton service for your rides.
-![TX MODE](https://raw.githubusercontent.com/doudar/SmartSpin2k/blob/wiki-updates/Pictures/SS2K_Control.png)
+![TX MODE](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/SS2K_Control.png)
 # Peloton Automatic Resistance
 Through the use of Qdomyos-Zwift, it will soon be possible to have automatic resistance for your instructor-guided rides in Peloton.  For this to work, you will need to use Tablet Mode and a secondary Android/IOS device running Qdomyos-Zwift.  In the near future, it may be possible to run QZ directly off the Peloton tablet.
 
