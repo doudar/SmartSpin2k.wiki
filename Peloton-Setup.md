@@ -37,6 +37,6 @@ To enable TX mode, flip the switch on the side of your device to face towards th
 Note:  You must reconnect the y-splitter to the Peloton tablet and flip the switch up if using the Peloton service for your rides.
 ![TX MODE](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/SS2K_Control.png)
 # Peloton Automatic Resistance
-Through the use of Qdomyos-Zwift, it will soon be possible to have automatic resistance for your instructor-guided rides in Peloton.  For this to work, you will need to use Tablet Mode and a secondary Android/IOS device running Qdomyos-Zwift.  In the near future, it may be possible to run QZ directly off the Peloton tablet.
+Through the use of Qdomyos-Zwift, it's possible to have automatic resistance for your instructor-guided rides in Peloton.  For this to work, you will need to use Tablet Mode and a secondary Android/IOS device running Qdomyos-Zwift.  In the near future, it may be possible to run QZ directly off the Peloton tablet. This isn't supported directly by SmartSpin2k - if you'd like to use Qdomyos-Zwift, please reach out to members of their community for help and configuration. 
 
 [Learn more here](https://www.qzfitness.com/)
