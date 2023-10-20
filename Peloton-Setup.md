@@ -13,7 +13,7 @@ There are **two modes** of operation with Peloton, controlled by a switch on the
 
 ## Tablet Mode
 
-Tablet mode is what most users work with. This mode works nicely within the Peloton ecosystem. The Peloton tablet will request data from the bike and the SmartSpin2k will listen to that communication passively. **You will need to be in a workout or free ride in the Peloton app** in order for SmartSpin2k to work.  
+Tablet mode is what most users work with. This mode works nicely within the Peloton ecosystem. The Peloton tablet will request data from the bike and the SmartSpin2k will listen to that communication passively. **You will need to be in a workout or free ride in the Peloton app** in order for SmartSpin2k to work in this mode.  
 
 To enable Tablet mode, flip the switch on the side of your device up, to face towards the ceiling.
 
