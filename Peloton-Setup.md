@@ -28,13 +28,13 @@ TX mode can be thought of as a headless mode - it does not require a free ride t
 
 To enable TX mode, flip the switch on the side of your device to face towards the ground.
 
-Disconnect the male end of the 3.5mm y-splitter from the tablet and leave the 3.5mm cable from the SmartSpin2k breakout cable connected to the bike sensor cable. 
+**Disconnect the male end of the 3.5mm y-splitter from the tablet** and leave the 3.5mm cable from the SmartSpin2k breakout cable connected through the y cable to the bike sensor cable. 
 
-**Note**:  It has been reported that not all Peloton Tablets will power on in this mode (with the data cable disconnected from the tablet.)  A loopback cable can be used to force operation. One of these can be created by using a 2x male to 1x female 3.5mm stereo headphone splitter and connecting one of the male ends into the female end. By looping one of the male ends of this cable into the female end and connecting the remaining male end to the bike's tablet, you can trick the bike into thinking the sensor cable is connected.
+**Note**:  It has been reported that **not all Peloton Tablets will power on in this mode** (with the data cable disconnected from the tablet.)  A loopback cable can be used to force operation. One of these can be created by using a 2x male to 1x female 3.5mm stereo headphone splitter and connecting one of the male ends into the female end. By looping one of the male ends of this cable into the female end and connecting the remaining male end to the bike's tablet, you can trick the bike into thinking the sensor cable is connected.
 
 [Connect to Zwift or other apps](https://github.com/doudar/SmartSpin2k/wiki/Riding-Zwift-with-SmartSpin2k)
 
-Note:  You must reconnect the y-splitter to the peloton tablet if using the Peloton service for your rides.
+Note:  You must reconnect the y-splitter to the Peloton tablet and flip the switch up if using the Peloton service for your rides.
 ![TX MODE](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/SS2K_Control.png)
 # Peloton Automatic Resistance
 Through the use of Qdomyos-Zwift, it will soon be possible to have automatic resistance for your instructor-guided rides in Peloton.  For this to work, you will need to use Tablet Mode and a secondary Android/IOS device running Qdomyos-Zwift.  In the near future, it may be possible to run QZ directly off the Peloton tablet.
