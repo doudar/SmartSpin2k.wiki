@@ -6,10 +6,10 @@ Owners of SmartSpin2k V1 and V2 require a power meter.  Additionally, the higher
 V3 hardware works natively with Peloton Bike.  The instructions below describe the usage scenarios with Peloton Bike hardware.
 
 # Peloton operating modes
-There are two modes of operation with Peloton, controlled by a switch on the side of the SmartSpin2K. The mode of operation you choose depends entirely on your use case. Setup and start procedures differ slightly for each mode.
+There are **two modes** of operation with Peloton, controlled by a switch on the side of the SmartSpin2K. The mode of operation you choose depends entirely on your use case. Setup and start procedures differ slightly for each mode.
 
--**Tablet mode** - Peloton tablet controls communications with the bike. 
--**TX mode** - SmartSpin2k controls communications with the bike. 
+* **Tablet mode** - Peloton tablet controls communications with the bike. 
+* **TX mode** - SmartSpin2k controls communications with the bike. 
 
 ## Tablet Mode
 
