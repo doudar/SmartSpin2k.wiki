@@ -3,6 +3,9 @@
 Please confirm that the basic dimensions of your Spin Bike head tube and resistance knob will interface with the SmartSpin2k. If you have any questions about this, leave a note with a photo in the discussions in the [Compatibility thread](https://github.com/doudar/SmartSpin2k/discussions/56). 
 
 # Version 3
+
+https://youtu.be/oiTEtSQFEr8?si=AXJS8Yb0P_dKViIe
+
 1. Use some Zip ties to mount the breakout cable to your bike.  You will want this to be in reach of the power cable and shifter cable.  
 ![Breakout cable](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/r3_breakout_cable.png)
 1. If using a wired shifter, mount it onto your bike and connect the headphone connector for the shifter to the breakout cable.
