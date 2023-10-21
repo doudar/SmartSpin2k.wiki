@@ -3,6 +3,7 @@
 Please confirm that the basic dimensions of your Spin Bike head tube and resistance knob will interface with the SmartSpin2k. If you have any questions about this, leave a note with a photo in the discussions in the [Compatibility thread](https://github.com/doudar/SmartSpin2k/discussions/56). 
 
 # Version 3
+Watch the video or read the instructions below
 
 [![Watch the video](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/Install_Still.png)](https://youtu.be/oiTEtSQFEr8?si=AXJS8Yb0P_dKViIe)
 
