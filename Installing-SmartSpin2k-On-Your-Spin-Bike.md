@@ -4,7 +4,7 @@ Please confirm that the basic dimensions of your Spin Bike head tube and resista
 
 # Version 3
 
-![Watch the video](https://youtu.be/oiTEtSQFEr8?si=AXJS8Yb0P_dKViIe)
+[![Watch the video](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/Install_Still.png)](https://youtu.be/oiTEtSQFEr8?si=AXJS8Yb0P_dKViIe)
 
 1. Use some Zip ties to mount the breakout cable to your bike.  You will want this to be in reach of the power cable and shifter cable.  
 ![Breakout cable](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/r3_breakout_cable.png)
