@@ -5,9 +5,7 @@
 OK, your SmartSpin2k is connected and the blue LED is slowly flashing, ready for you to provide some Bluetooth connections and you’re ready to ride! SmartSpin2k will act as a Bluetooth multiplexer and serve all of your connections.  This means it operates as a single point for your sensors to connect to.  You can then pair your device to the SmartSpin2K as a single sensor.  This is helpful for devices like the AppleTV which are limited to just two connections at a time.
 
 # Pairing Bluetooth Sensors
-Navigate any browser which is connected to the same network as the SmartSpin2k to [http://smartspin2k.local/](http://smartspin2k.local/)
-
-**Note** - If you have not previously connected the SmartSpin2k to your network, you can connect to the SmartSpin2k WiFi network, password is password. 
+Navigate any browser which is connected to the same network as the SmartSpin2k to [http://smartspin2k.local/](http://smartspin2k.local/)**Note** - If you have not previously connected the SmartSpin2k to your network, you can connect to the SmartSpin2k WiFi network, password is password. 
 
 * Click on Bluetooth Scanner
 * ![Bluetooth Settings](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/bluetooth_settings.png)
