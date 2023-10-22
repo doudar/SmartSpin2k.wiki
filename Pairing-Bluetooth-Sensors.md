@@ -8,7 +8,7 @@ OK, your SmartSpin2k is connected and the blue LED is slowly flashing, ready for
 Navigate any browser which is connected to the same network as the SmartSpin2k to [http://smartspin2k.local/](http://smartspin2k.local/)
 
 
-**Note** - If you have not previously connected the SmartSpin2k to your network, you can connect to the SmartSpin2k WiFi network, password is password. 
+**Note** - If you have not previously connected the SmartSpin2k to your network, connect to the SmartSpin2k WiFi network. The password is "password". 
 
 * Click on Bluetooth Scanner
 * ![Bluetooth Settings](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/bluetooth_settings.png)
