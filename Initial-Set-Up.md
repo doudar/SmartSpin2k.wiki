@@ -3,9 +3,20 @@
 #### How do I connect SS2K to my network and customize the settings?
 
 So you have printed off your parts, followed the build guide, and powered up the SmartSpin2k for the first time. This guide will get you started.
+# Quickstart!
+If you use a BLE power meter **and** BLE HR monitor, and If there are no other BLE Power/HR devices near you (i.e. you don't live in an apartment) you'll be able to just hop on and ride. But, there's a preferred power on order to get everything operating smoothly. 
 
+1. Turn on the SmartSpin2k. 
+2. Turn on your HR monitor and power meter.
+3. Open your preferred cycling app (Zwift, Fulgaz, Trainer Road, etc...)
+4. Pair the SmartSpin2k in those apps.
 
-# Configure Wifi
+And the ride...That's it. 
+
+If you'd like to make changes to shift steps or other advanced settings, then you can continue with the steps below. 
+
+# Accessing Advanced Settings:
+## Configure Wifi
 * On initial boot the SmartSpin2k will create its own Wifi network Access Point with the SSID of “SmartSpin2k”.  If asked for a password, use "password" without the quotes
 
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/wiki_SSID.jpg)
@@ -23,7 +34,7 @@ So you have printed off your parts, followed the build guide, and powered up the
 
 ![](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/configuration_page.png)
 
-# Configure Motor Direction
+## Configure Motor Direction
 You may need to flip your motor's orientation depending on how it is wired.  This can be done directly in the SmartSpin2K user interface.  
 
 * Mount your SmartSpin2K on your bike alternatively, place it on a table with the knob cup facing up towards the ceiling.
@@ -43,7 +54,7 @@ You may need to flip your motor's orientation depending on how it is wired.  Thi
 * Click Save Settings
 * Repeat these steps to test shifting on the web shifter again.  The motor should now be turning in the correct direction.
 
-# Configure Shifter Direction
+## Configure Shifter Direction
 You might need to adjust the shifter direction.  These steps will help you test and change the direction if necessary:
 
 * Connect the shifter to your SmartSpin2K if is not already connected.
