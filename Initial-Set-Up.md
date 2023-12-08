@@ -11,7 +11,7 @@ If you use a BLE power meter **and** BLE HR monitor, and If there are no other B
 3. Open your preferred cycling app (Zwift, Fulgaz, Trainer Road, etc...)
 4. Pair the SmartSpin2k in those apps.
 
-And the ride...That's it. 
+And then ride...Seriously, that's it. 
 
 If you'd like to make changes to shift steps or other advanced settings, then you can continue with the steps below. 
 
