@@ -11,7 +11,7 @@ There are **two modes** of operation with Peloton, controlled by a switch on the
 
 * **For best performance, select "none" as the power meter in the SmartSpin2k Bluetooth scanner settings. 
 
-<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/Peloton_Y_Cable.png" width="200">
+<img src="https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/Peloton_Y_Cable.png">
 
 ## Tablet Mode
 
