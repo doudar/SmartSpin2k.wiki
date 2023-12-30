@@ -13,7 +13,7 @@ The components in this list are required for the assembly of all versions of the
 | qty |           Part          | Amazon                  | Aliexpress                                            
 |-----|:-----------------------:|-------------------------|-------------------------------------------------------|
 | 1   | 38mm NEMA 17 Stepper | https://a.co/d/iN8ikZy | https://www.aliexpress.com/item/4000474225551.html    |
-| 1   | 24V Power Supply        | https://amzn.to/3r4e1i0 | https://www.aliexpress.com/item/32975192317.html      |
+| 1   | 12 or 24V Power Supply*        | https://a.co/d/ifaZIT9 | https://www.aliexpress.com/item/32975192317.html      |
 | 2   | Tactile Switches        | https://amzn.to/33ezmKx | https://www.aliexpress.com/item/32958087576.html      |
 | 2   | 608 Skate Bearings      | https://amzn.to/3isBzrW | https://www.aliexpress.com/item/32700232097.html      | 
 | 1   | Stereo RCA-->3.5mm headphone "Y" Cable | |  https://www.aliexpress.com/item/4000204275028.html | 
@@ -21,6 +21,7 @@ The components in this list are required for the assembly of all versions of the
 | 1 | 5/16" washers | | | | |
 | 2 | 5/16" nuts | | | | |
 
+* Power supply can be in the 12v-24v range.  Aim for 1amp or greater.  If using the SmartSpin2K PCB Kit, you will need a 5.5x2.1 connector.
 
 Optional equipment so you can actually use it for fitness:
 |qty    |         Part             |              Link                      |
