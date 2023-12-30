@@ -21,7 +21,7 @@ The components in this list are required for the assembly of all versions of the
 | 1 | 5/16" washers | | | | |
 | 2 | 5/16" nuts | | | | |
 
-* Power supply can be in the 12v-24v range.  Aim for 1amp or greater.  If using the SmartSpin2K PCB Kit, you will need a 5.5x2.1 connector.
+*Power supply can be in the 12v-24v range.  Aim for 1amp or greater.  If using the SmartSpin2K PCB Kit, you will need a 5.5x2.1 connector.
 
 Optional equipment so you can actually use it for fitness:
 |qty    |         Part             |              Link                      |
