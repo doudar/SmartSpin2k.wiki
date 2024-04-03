@@ -1,7 +1,7 @@
 # Version 3
 **Watch the video or read the instructions below**
 
-[![Watch the video](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/Install_Still.png)](https://youtu.be/oiTEtSQFEr8?si=AXJS8Yb0P_dKViIe)
+[![Watch the video](https://raw.githubusercontent.com/doudar/SmartSpin2k/wiki-updates/Pictures/Install_Still.png)](https://www.youtube.com/watch?v=yVXgECHQq3w&t=1s)
 
 1. Use some Zip ties to mount the breakout cable to your bike.  You will want this to be in reach of the power cable and shifter cable.  
 ![Breakout cable](https://raw.githubusercontent.com/doudar/SmartSpin2k/develop/Pictures/r3_breakout_cable.png)
