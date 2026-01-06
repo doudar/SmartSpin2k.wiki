@@ -23,7 +23,7 @@ Prerequisites
 
     Scroll to the bottom of the page. You will see the Debug Console and a Save Log button.
 
-    Important: Leave this page open. It will capture events in real-time. 
+    Important: Leave this page open the entire time while capturing logs. It will capture events in real-time. 
 
 3. Preform whatever actions need to be logged. 
 
